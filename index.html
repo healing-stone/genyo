@@ -1,0 +1,823 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>玄耀｜暦と五行で、あなたの石を迎える。</title>
+<meta name="description" content="富士の麓から。季節と五行を手がかりに天然石を迎える店、玄耀。四神の環、九星診断、迎石の儀。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://hokurodan7100-png.github.io/genyo/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="玄耀｜闇に宿り、内から耀く。">
+<meta property="og:description" content="暦と五行で、あなたの石を迎える。">
+<meta property="og:image" content="https://hokurodan7100-png.github.io/genyo/ogp.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"玄耀","logo":"https://hokurodan7100-png.github.io/genyo/favicon.svg"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"サイズはどう選びますか？","acceptedAnswer":{"@type":"Answer","text":"手首の周りを測り、ぴったりめなら実測＋0.5cm、ゆったりめなら＋1cmを内周の目安にしてください。無料サイズ調整の対象と申込方法は商品ページでご案内します。"}},{"@type":"Question","name":"石に処理はされていますか？","acceptedAnswer":{"@type":"Answer","text":"玄武のブラックアゲートは染色ありです。その他の処理はロットごとに確認し、商品ページに記載します。"}},{"@type":"Question","name":"いつ購入できますか？","acceptedAnswer":{"@type":"Answer","text":"販売は2027年2月4日20時からBASEで開始します。価格と発売日時は1月20日にLINEで先行案内し、1月21日に一般公開します。"}},{"@type":"Question","name":"石や迎石の儀にはどんな意味がありますか？","acceptedAnswer":{"@type":"Answer","text":"石の意味は言い伝えに基づきます。迎石の儀は季節に目を向けるひとときとして提案する習わしです。効果を保証するものではありません。"}}]}</script>
+<script>
+const LINKS = { line: '#', base: '#', instagram: '#', tokushoho: '#', privacy: '#' };
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Shippori+Mincho:wght@500;600&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap">
+<style>
+:root {
+  color-scheme: dark;
+  --ink: #0e0e0e;
+  --gold: #c9a24d;
+  --pale: #e3cf97;
+  --text: #ede6d6;
+  --muted: #b8ae98;
+  --rule: #c9a24d42;
+  --serif: "Shippori Mincho", "Yu Mincho", "Hiragino Mincho ProN", serif;
+  --sans: "Zen Kaku Gothic New", "Yu Gothic", sans-serif;
+  --latin: "Cormorant Garamond", Georgia, serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { background: var(--ink); scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { margin: 0; isolation: isolate; color: var(--text); font: 400 1rem/1.95 var(--serif); }
+h1, h2, h3, p, figure { margin: 0; }
+h1, h2, h3 { font-weight: 500; line-height: 1.4; }
+h2 { color: var(--pale); font-size: clamp(1.65rem, 3.4vw, 2.65rem); letter-spacing: .11em; }
+h3 { letter-spacing: .075em; }
+p + p { margin-top: 1em; }
+small { font: 400 .8125rem/1.65 var(--sans); color: var(--muted); }
+a { color: inherit; text-underline-offset: .3em; }
+a:hover { color: var(--pale); }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--pale); outline-offset: 4px; }
+svg { display: block; max-width: 100%; }
+rt { font-size: .47em; letter-spacing: .04em; }
+.muted, .tradition { color: var(--muted); }
+.wrap { width: min(100% - 2.75rem, 72rem); margin-inline: auto; }
+.narrow { max-width: 44rem; }
+.section { padding-block: clamp(5rem, 9.5vw, 10rem); }
+.sr-only, .skip:not(:focus) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip:focus { position: fixed; top: .75rem; left: .75rem; z-index: 5; padding: .6rem 1rem; background: var(--ink); }
+
+.sky {
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22 viewBox%3D%220 0 1500 1000%22%3E%3Cg stroke-linecap%3D%22round%22%3E%3Cpath d%3D%22M237 704h.01M475 622h.01M769 582h.01M315 769h.01M35 996h.01M669 593h.01M205 521h.01M1125 549h.01M570 501h.01M373 797h.01M611 537h.01M298 595h.01M1434 386h.01M1156 547h.01M1373 321h.01M785 753h.01M638 496h.01M386 820h.01M327 791h.01M119 715h.01M25 785h.01M539 682h.01M155 942h.01M1336 323h.01M1379 453h.01M686 648h.01M199 631h.01M566 912h.01M1100 714h.01M1195 386h.01M1229 290h.01M1236 182h.01M730 551h.01M582 763h.01M173 878h.01M304 646h.01M1483 378h.01M1320 517h.01M104 763h.01M216 847h.01M797 622h.01M1279 466h.01M1237 260h.01M248 935h.01M306 606h.01M359 637h.01M482 651h.01M692 404h.01M504 674h.01M1231 347h.01M536 407h.01M1275 508h.01M1261 433h.01M24 798h.01M1352 604h.01M1037 431h.01M698 534h.01M582 658h.01M1184 360h.01M1295 630h.01M328 432h.01M915 567h.01M297 751h.01M186 722h.01M739 638h.01M1205 284h.01M812 470h.01M647 628h.01M961 765h.01M728 494h.01M1014 548h.01M88 699h.01M44 651h.01M834 510h.01M829 425h.01M855 831h.01M1246 493h.01M59 832h.01M1070 468h.01M4 651h.01M106 834h.01M791 570h.01M400 651h.01M1216 726h.01M1035 360h.01M800 522h.01M357 638h.01M643 422h.01M982 439h.01M304 610h.01M644 680h.01M741 607h.01M534 591h.01M133 996h.01M278 739h.01M151 719h.01M1250 609h.01M1418 288h.01M1051 497h.01M930 468h.01M874 619h.01M1110 440h.01M1148 240h.01M1431 235h.01M1434 305h.01M507 306h.01M121 684h.01M401 682h.01M648 642h.01M841 849h.01M816 695h.01M822 460h.01M395 700h.01M870 384h.01M213 499h.01M853 439h.01M406 788h.01M1255 99h.01M501 750h.01M106 706h.01M1195 219h.01M1427 481h.01M122 802h.01M384 949h.01M133 623h.01M475 789h.01M1348 530h.01M1370 303h.01M929 632h.01M508 560h.01M869 378h.01M1138 317h.01M185 646h.01M773 600h.01M712 794h.01M1210 234h.01M523 683h.01M1231 553h.01M716 770h.01M1312 390h.01M1203 632h.01M126 619h.01M144 768h.01M775 408h.01M3 801h.01M485 654h.01M389 805h.01M1493 233h.01M1488 97h.01M363 492h.01M1111 258h.01M152 774h.01M233 643h.01M491 623h.01M529 820h.01M1348 325h.01M847 550h.01M406 671h.01M427 448h.01M1109 414h.01M621 673h.01M971 472h.01M363 567h.01M154 971h.01M410 870h.01M106 575h.01M402 643h.01M165 907h.01M294 702h.01M401 680h.01M584 945h.01M1166 274h.01M1411 453h.01M1168 212h.01M717 556h.01M511 345h.01M1238 658h.01M364 958h.01M1457 384h.01M346 709h.01M1450 281h.01M680 657h.01M507 965h.01M781 556h.01M1418 227h.01M994 366h.01M645 553h.01M1413 371h.01M203 804h.01M1223 320h.01M174 803h.01M1152 179h.01M351 417h.01M1015 491h.01M1246 356h.01M259 892h.01M1118 518h.01M85 683h.01M1409 460h.01M1303 454h.01M660 490h.01M869 459h.01M62 744h.01M188 966h.01M77 897h.01M1060 399h.01M941 542h.01M705 440h.01M1092 526h.01M1444 395h.01M1066 420h.01M1014 486h.01M16 688h.01M852 437h.01M499 540h.01M1266 425h.01M505 551h.01M1397 257h.01M115 740h.01M1001 520h.01M531 486h.01M1062 463h.01M1491 307h.01M312 650h.01M824 708h.01M560 640h.01M852 529h.01M1133 274h.01M1437 19h.01M773 525h.01M914 530h.01M911 179h.01M1466 332h.01M452 598h.01M355 900h.01M1250 326h.01M805 857h.01M1229 377h.01M466 522h.01M553 586h.01M234 488h.01M377 557h.01M1481 162h.01M6 927h.01M962 572h.01M110 957h.01M389 782h.01M153 918h.01M677 451h.01M1120 518h.01M950 271h.01M185 720h.01M1467 541h.01M893 498h.01M524 769h.01M419 476h.01M425 678h.01M1235 493h.01M1126 216h.01M1356 512h.01M48 1002h.01M1318 105h.01M1091 403h.01M547 568h.01M984 361h.01M925 434h.01M533 752h.01M875 798h.01M12 411h.01M1439 147h.01M182 731h.01M774 474h.01M13 947h.01M21 736h.01M585 632h.01M221 853h.01M123 773h.01M1268 209h.01M1472 163h.01M1261 353h.01M546 777h.01M545 489h.01M34 770h.01M186 641h.01M1450 163h.01M23 629h.01M659 655h.01M331 790h.01M1216 406h.01M381 721h.01M1135 357h.01M1405 355h.01M1183 562h.01M1456 425h.01M108 641h.01M1042 309h.01M419 938h.01M528 553h.01M535 557h.01M1234 445h.01M412 577h.01M1289 273h.01M722 682h.01M614 635h.01M956 348h.01M447 513h.01M874 640h.01M462 780h.01M384 708h.01M231 647h.01M1038 128h.01M186 676h.01M156 895h.01M1014 588h.01M1110 443h.01M373 995h.01M727 495h.01M593 570h.01M526 684h.01M430 841h.01%22 stroke%3D%22%238794ae50%22 stroke-width%3D%221%22%2F%3E%3Cpath d%3D%22M338 943h.01M885 677h.01M1288 519h.01M1296 851h.01M515 353h.01M649 63h.01M145 130h.01M539 892h.01M1140 239h.01M23 840h.01M84 469h.01M713 731h.01M105 875h.01M319 897h.01M788 698h.01M580 817h.01M812 635h.01M980 267h.01M475 230h.01M741 434h.01M1154 375h.01M1180 291h.01M608 981h.01M1022 29h.01M1207 976h.01M1192 155h.01M649 911h.01M1105 619h.01M415 880h.01M228 493h.01M1137 225h.01M792 213h.01M512 478h.01M693 208h.01M798 940h.01M739 826h.01M584 518h.01M1259 523h.01M340 972h.01M666 428h.01M1397 57h.01M756 259h.01M358 129h.01M995 996h.01M1466 19h.01M1254 667h.01M140 45h.01M351 100h.01M88 940h.01M591 708h.01M730 659h.01M478 542h.01M1452 714h.01M58 893h.01M788 322h.01M22 42h.01M1355 925h.01M911 159h.01M986 558h.01M1138 68h.01M194 163h.01M714 110h.01M423 708h.01M1125 14h.01M252 905h.01M299 966h.01M690 313h.01M1152 192h.01M73 134h.01M360 344h.01M463 37h.01M1133 527h.01M15 385h.01M560 381h.01M955 180h.01M725 837h.01M216 558h.01M799 929h.01M912 775h.01M461 534h.01M742 363h.01M172 509h.01M348 932h.01M906 499h.01M922 957h.01M1025 418h.01M765 888h.01M1102 821h.01M225 169h.01M542 438h.01M1372 539h.01M535 952h.01M400 679h.01M427 139h.01M1157 73h.01M736 286h.01M790 907h.01M214 528h.01M1050 940h.01M966 909h.01M1063 700h.01M1302 642h.01M674 244h.01M589 57h.01M51 454h.01M467 861h.01M333 615h.01M9 4h.01M1274 523h.01M129 275h.01M942 416h.01M422 150h.01M422 145h.01M645 942h.01M867 561h.01M745 754h.01M13 586h.01M431 44h.01M306 843h.01M271 23h.01M520 477h.01M81 725h.01M524 669h.01M1036 297h.01M811 348h.01M922 288h.01M906 828h.01M312 786h.01M1152 736h.01M1014 51h.01M581 287h.01M1074 43h.01M1363 184h.01M457 899h.01M306 640h.01M695 79h.01M946 346h.01M194 603h.01M1013 794h.01M1079 837h.01M1247 891h.01M1195 60h.01M899 94h.01M250 160h.01M659 584h.01M167 111h.01M266 748h.01M736 712h.01M96 812h.01M1457 227h.01M649 11h.01M683 770h.01M1328 854h.01M515 282h.01M952 431h.01M928 16h.01M1407 945h.01M1392 477h.01M487 49h.01M105 210h.01M1 888h.01M1096 551h.01M813 823h.01M1384 659h.01M1342 584h.01M936 881h.01M1061 942h.01M1143 655h.01M25 664h.01M1007 356h.01M185 451h.01M300 2h.01M454 634h.01M626 942h.01M1193 934h.01M146 11h.01M447 459h.01M466 279h.01M813 667h.01M1011 694h.01M336 946h.01M443 135h.01M919 103h.01M49 53h.01M907 546h.01M90 135h.01M96 23h.01M475 790h.01M1090 646h.01M91 272h.01M888 88h.01M1369 278h.01M1222 245h.01M753 100h.01M806 126h.01M452 995h.01M532 976h.01M598 664h.01M50 867h.01M1285 905h.01M1229 304h.01M16 400h.01M110 97h.01M8 864h.01M1108 130h.01M294 235h.01M965 782h.01M1024 666h.01M637 1h.01M1099 233h.01M1219 388h.01M790 72h.01M820 587h.01M607 853h.01M1415 818h.01M162 349h.01M882 798h.01M612 382h.01M1339 33h.01M100 923h.01M116 730h.01M588 120h.01M1263 944h.01M707 352h.01M922 83h.01M1383 45h.01M704 68h.01M427 820h.01M1048 404h.01M577 805h.01M394 889h.01M336 589h.01M1017 252h.01M279 433h.01M1310 726h.01M715 554h.01M1201 22h.01M326 307h.01M761 532h.01M815 567h.01M280 444h.01M790 622h.01M547 782h.01M244 332h.01M77 315h.01M1243 915h.01M1471 249h.01M1258 8h.01M1445 955h.01M348 748h.01M1255 904h.01M1070 910h.01M183 285h.01M427 424h.01M341 609h.01M235 344h.01M74 932h.01M52 102h.01M24 602h.01M1459 308h.01M1470 482h.01M1064 456h.01M44 354h.01M826 618h.01M182 493h.01M65 983h.01M887 291h.01M1062 415h.01M454 858h.01M1034 482h.01M598 738h.01M1018 153h.01M561 666h.01M1273 509h.01M826 627h.01M356 232h.01M1015 959h.01M356 857h.01M728 384h.01M1448 949h.01M1200 397h.01M26 598h.01M1094 227h.01M300 720h.01M1182 744h.01M1088 757h.01M1417 852h.01M1087 875h.01M80 477h.01M339 688h.01M146 951h.01M127 743h.01M1219 175h.01M605 691h.01M876 212h.01M218 634h.01M27 702h.01M784 74h.01M625 989h.01M1232 125h.01M421 891h.01M746 684h.01M1271 67h.01M916 554h.01M878 929h.01M431 559h.01M17 267h.01M309 270h.01M714 688h.01M1176 82h.01M1301 957h.01M242 898h.01M755 564h.01M467 301h.01M138 195h.01M590 955h.01M757 481h.01M752 398h.01M441 88h.01M258 638h.01M1460 159h.01M697 184h.01M639 169h.01M289 735h.01M461 27h.01M329 200h.01M578 958h.01M813 942h.01M210 571h.01M384 251h.01M29 14h.01M1125 248h.01M1328 590h.01M815 486h.01M1127 128h.01M4 500h.01M1448 170h.01M680 607h.01M674 582h.01M364 70h.01M769 412h.01M987 170h.01M1433 415h.01M1293 993h.01M882 699h.01M1248 218h.01M864 530h.01M1077 389h.01M84 564h.01M1455 426h.01M1484 599h.01M239 458h.01M861 937h.01M990 390h.01M1141 294h.01M123 26h.01M948 628h.01M1225 75h.01M1334 714h.01M1146 597h.01M803 971h.01M991 576h.01M1485 150h.01M1427 266h.01M1128 112h.01M81 267h.01M554 107h.01M448 279h.01M356 268h.01M1340 574h.01M1282 596h.01M415 442h.01M591 127h.01M1187 614h.01M1141 561h.01M911 966h.01M1482 141h.01M782 497h.01M471 318h.01M697 197h.01M8 771h.01M408 513h.01M339 174h.01M1287 504h.01M348 193h.01M1429 458h.01M789 656h.01M202 617h.01M240 51h.01M533 768h.01M1048 730h.01M1405 865h.01M265 746h.01M755 42h.01M487 825h.01M1246 599h.01M421 106h.01M176 872h.01M352 837h.01M815 69h.01M78 856h.01M87 510h.01M368 738h.01M715 87h.01M266 995h.01M89 409h.01M793 643h.01M1446 33h.01M694 938h.01M1356 1h.01M1277 175h.01M1162 927h.01M411 443h.01M1182 857h.01M1041 237h.01M1370 757h.01M1316 593h.01M737 370h.01M956 335h.01M1462 653h.01M969 65h.01M272 59h.01M994 30h.01M892 376h.01M833 847h.01M621 349h.01M97 822h.01M464 473h.01M150 128h.01M200 827h.01M1101 382h.01M538 752h.01M1226 715h.01M668 136h.01M900 180h.01M75 455h.01M705 896h.01M1481 543h.01M74 51h.01M996 708h.01M538 902h.01M343 940h.01M1406 963h.01M1215 173h.01M1017 511h.01M706 483h.01M168 909h.01M1260 198h.01M988 816h.01M127 923h.01M1125 63h.01M991 570h.01M1212 766h.01M1224 474h.01M1309 751h.01M543 190h.01M1330 364h.01M1361 9h.01M216 290h.01M110 951h.01M471 381h.01M1398 651h.01M1247 902h.01M1298 607h.01M1246 117h.01M1334 492h.01M498 383h.01M1363 836h.01M295 224h.01M571 154h.01M1490 26h.01M1212 482h.01M1415 226h.01M943 830h.01M1299 593h.01M121 386h.01M803 86h.01M1021 751h.01M76 423h.01M1175 247h.01M1254 88h.01M1106 201h.01M410 934h.01M871 136h.01M198 211h.01M1159 990h.01M542 312h.01M1155 680h.01M1164 888h.01M515 611h.01M619 353h.01M1117 991h.01M514 696h.01M85 816h.01M154 998h.01M89 348h.01M479 199h.01M634 369h.01M93 761h.01M790 623h.01M1478 962h.01M1295 101h.01M1491 626h.01M1146 718h.01M1233 250h.01M1375 985h.01M1206 726h.01M867 929h.01M254 535h.01M1105 636h.01M760 13h.01M618 189h.01M665 239h.01M1142 217h.01M681 673h.01M217 529h.01M1482 185h.01M195 845h.01M362 307h.01M1444 208h.01M609 225h.01M415 826h.01M81 94h.01M1297 150h.01M740 991h.01M585 160h.01M851 311h.01M1223 365h.01M677 583h.01M31 144h.01M1468 616h.01M1012 164h.01M770 225h.01M856 549h.01M194 524h.01M1004 742h.01M442 924h.01M580 971h.01M133 40h.01M326 971h.01M197 657h.01M861 638h.01M1231 843h.01M1273 504h.01M377 167h.01M850 846h.01M393 860h.01M913 823h.01M1135 119h.01M722 181h.01M168 29h.01M264 571h.01M1454 403h.01M1446 308h.01M1456 436h.01M1313 925h.01M710 863h.01M221 917h.01M1290 572h.01M57 169h.01M560 562h.01M467 321h.01M914 982h.01M369 221h.01M527 448h.01M727 484h.01M310 698h.01M684 350h.01M391 5h.01M1177 559h.01M330 315h.01M646 212h.01M188 628h.01M262 890h.01M1052 927h.01M275 992h.01M1392 845h.01M587 713h.01M8 255h.01M957 529h.01M1295 263h.01M880 545h.01M1301 565h.01M448 285h.01M749 534h.01M550 722h.01M395 531h.01M1433 630h.01M389 371h.01M1495 562h.01M1044 246h.01M1313 59h.01M895 609h.01M1357 737h.01M1222 5h.01M1180 390h.01M1474 187h.01M856 288h.01M655 932h.01M1326 512h.01M1107 197h.01M1041 387h.01M875 681h.01M1175 137h.01M50 554h.01M1306 19h.01M1372 966h.01M1160 667h.01M322 215h.01M902 599h.01M507 849h.01M100 947h.01M929 190h.01M791 960h.01M168 999h.01M11 520h.01M920 295h.01M683 108h.01M1466 58h.01M495 117h.01%22 stroke%3D%22%23c2cbe35e%22 stroke-width%3D%221%22%2F%3E%3Cpath d%3D%22M998 915h.01M1414 814h.01M1486 968h.01M21 289h.01M690 842h.01M73 699h.01M1238 80h.01M82 320h.01M176 750h.01M125 742h.01M40 433h.01M1438 15h.01M27 6h.01M1434 538h.01M1275 466h.01M1103 410h.01M510 108h.01M523 923h.01M1447 404h.01M293 756h.01M785 616h.01M146 29h.01M754 555h.01M1474 790h.01M863 293h.01M1379 734h.01M781 733h.01M363 705h.01M785 242h.01M1252 569h.01M1266 196h.01M563 19h.01M1384 433h.01M1190 528h.01M304 75h.01M185 403h.01M1087 152h.01M1224 261h.01M246 30h.01M536 130h.01M380 265h.01M238 452h.01M314 894h.01M94 643h.01M533 746h.01M19 998h.01M298 251h.01M835 568h.01M737 706h.01M9 752h.01M408 472h.01M1214 111h.01M40 179h.01M85 791h.01M1262 14h.01M562 144h.01M308 940h.01M762 696h.01M499 854h.01M1356 51h.01M55 312h.01M876 326h.01M853 244h.01M265 669h.01M518 950h.01M1160 190h.01M168 629h.01M191 142h.01M126 618h.01M495 694h.01M296 548h.01M1088 179h.01M403 203h.01M90 595h.01M208 960h.01M1066 476h.01M1351 130h.01M954 635h.01M1126 891h.01M445 475h.01M1269 660h.01M457 581h.01M454 674h.01M197 501h.01M459 281h.01M355 77h.01M567 689h.01M741 241h.01M236 549h.01M1191 470h.01M400 65h.01M995 638h.01M1188 577h.01M1078 817h.01M1073 835h.01M1089 350h.01M1030 854h.01M331 613h.01M63 214h.01M1175 370h.01M130 119h.01M776 563h.01M800 299h.01M692 3h.01M243 816h.01M421 643h.01M1366 903h.01M686 515h.01M862 196h.01M516 572h.01M1186 185h.01M672 931h.01M581 187h.01M1430 502h.01M556 305h.01M1489 409h.01M1273 413h.01M834 270h.01M652 18h.01M1175 352h.01M973 872h.01M437 392h.01M1423 426h.01M632 644h.01M164 716h.01M986 403h.01M1298 525h.01M657 540h.01M928 126h.01M865 361h.01M142 662h.01M723 469h.01M1143 466h.01M573 180h.01M6 810h.01M1220 195h.01M506 68h.01M337 863h.01M225 947h.01M323 307h.01M1109 269h.01M1473 771h.01M1217 179h.01M890 978h.01M821 215h.01M1354 674h.01M776 695h.01M945 314h.01M1412 205h.01M1134 332h.01M843 364h.01M1397 821h.01M234 564h.01M317 682h.01M415 604h.01M177 368h.01M556 350h.01M1285 456h.01M1295 933h.01M943 932h.01M648 817h.01M299 818h.01M1497 798h.01M1162 340h.01M79 746h.01M11 491h.01M386 98h.01M792 261h.01M617 232h.01M1287 154h.01M148 521h.01M1297 403h.01M96 765h.01M21 848h.01M939 972h.01M929 886h.01M571 388h.01M1300 618h.01M152 825h.01M486 577h.01M260 395h.01M245 907h.01M1191 150h.01M435 101h.01M546 83h.01M786 795h.01M1124 388h.01M255 194h.01M504 915h.01M61 641h.01M1450 513h.01M730 52h.01M1109 163h.01M732 576h.01M468 270h.01M1098 26h.01M34 213h.01M736 994h.01M438 179h.01M486 667h.01M674 889h.01M240 949h.01M68 404h.01M566 369h.01M768 773h.01M225 762h.01M992 577h.01M1045 763h.01M161 469h.01M1210 543h.01M909 327h.01M759 995h.01M1365 273h.01M513 225h.01M743 561h.01M215 652h.01M795 795h.01M651 784h.01M1250 102h.01M911 493h.01M790 53h.01M859 971h.01M5 978h.01M784 665h.01M459 820h.01M1230 401h.01M946 892h.01M394 295h.01M1067 166h.01M462 980h.01M829 632h.01M551 126h.01M778 679h.01M644 61h.01M828 673h.01M910 422h.01M441 867h.01M850 901h.01M158 837h.01M232 548h.01M1206 264h.01M638 176h.01M686 31h.01M1226 944h.01M491 306h.01M1184 151h.01M31 384h.01M269 415h.01M1422 181h.01M1159 313h.01M313 121h.01M176 529h.01M982 476h.01M173 95h.01M175 755h.01M808 288h.01M1415 290h.01M1044 496h.01M976 840h.01M324 895h.01M96 446h.01M1307 695h.01M706 906h.01M900 376h.01M631 127h.01M680 214h.01M48 60h.01M1389 15h.01M797 942h.01M1292 520h.01M365 107h.01M1232 928h.01M962 338h.01M847 710h.01M94 222h.01M1238 262h.01M898 604h.01M875 593h.01M858 606h.01M110 186h.01M1011 46h.01M1335 851h.01M689 7h.01M148 580h.01M1098 859h.01M884 964h.01M781 261h.01M1019 961h.01M644 749h.01M866 144h.01M991 893h.01M798 596h.01M1091 887h.01M779 543h.01M971 467h.01M963 478h.01M609 155h.01M243 687h.01M924 897h.01M1137 118h.01M182 936h.01M816 500h.01M300 81h.01M862 589h.01M1003 225h.01M1118 158h.01M615 381h.01M1096 147h.01M883 782h.01M770 268h.01M425 721h.01M248 360h.01M1425 362h.01M498 611h.01M958 345h.01M1476 741h.01M789 372h.01M1211 366h.01M408 845h.01M516 887h.01M222 432h.01M654 980h.01M367 69h.01M1044 44h.01M1445 933h.01M988 160h.01M1221 346h.01M1103 841h.01M667 922h.01M285 81h.01M633 79h.01M902 124h.01M986 359h.01M519 159h.01M211 72h.01M1280 454h.01M825 543h.01M188 156h.01M42 851h.01M861 12h.01M564 602h.01M962 542h.01M243 371h.01M96 159h.01M163 821h.01M17 177h.01%22 stroke%3D%22%23ede6d69e%22 stroke-width%3D%221.35%22%2F%3E%3Cpath d%3D%22M833 767h.01M416 54h.01M432 419h.01M469 148h.01M1192 942h.01M233 369h.01M460 530h.01M1218 105h.01M428 162h.01M885 458h.01M882 208h.01M126 944h.01M212 613h.01M1465 897h.01M764 477h.01M805 210h.01M78 264h.01M710 181h.01M376 256h.01M494 175h.01M900 467h.01M1147 524h.01M164 548h.01M993 5h.01M461 880h.01M800 779h.01M943 656h.01M925 756h.01M287 133h.01M793 751h.01M987 859h.01M1411 236h.01M1425 178h.01M1233 996h.01M807 304h.01M344 728h.01M1209 45h.01M321 621h.01M365 784h.01M315 574h.01M528 836h.01M1382 930h.01M1224 62h.01M286 374h.01M710 668h.01M496 408h.01M632 474h.01M263 26h.01M625 361h.01M197 473h.01M1196 181h.01M829 801h.01M556 975h.01M615 190h.01M519 795h.01M1164 814h.01M219 329h.01M499 868h.01M320 533h.01M1250 968h.01M482 684h.01M1267 859h.01M35 117h.01M1096 413h.01M462 273h.01M862 542h.01M434 648h.01M902 75h.01M598 435h.01M932 586h.01M1248 111h.01M603 521h.01M895 975h.01M600 806h.01M1312 754h.01M757 366h.01M1117 92h.01M634 276h.01M911 282h.01M1251 217h.01M667 451h.01M1270 449h.01M1252 473h.01M1414 42h.01M1400 776h.01M173 863h.01M1410 573h.01M1037 902h.01M602 192h.01M1284 73h.01M628 54h.01M1125 414h.01M477 375h.01M793 115h.01M1436 25h.01M848 89h.01M823 467h.01M1316 478h.01M1395 331h.01M549 513h.01M465 528h.01M1382 237h.01M677 884h.01M1411 939h.01M515 629h.01M63 340h.01M239 405h.01M720 248h.01M1091 345h.01M1093 852h.01M141 517h.01M619 133h.01%22 stroke%3D%22%23ede6d6ce%22 stroke-width%3D%221.7%22%2F%3E%3Cpath d%3D%22M173 836h.01M640 839h.01M1478 538h.01M1067 373h.01M375 873h.01M463 794h.01M66 659h.01M438 862h.01M376 871h.01M134 788h.01M147 20h.01M862 680h.01M1150 820h.01M1225 408h.01M585 720h.01M829 892h.01M613 276h.01M614 499h.01M1086 285h.01M111 318h.01M110 704h.01M1450 609h.01M185 815h.01M426 130h.01M160 722h.01M689 765h.01M478 494h.01M412 80h.01M751 911h.01M74 73h.01M504 303h.01M604 476h.01%22 stroke%3D%22%23c9a24dac%22 stroke-width%3D%221.55%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E") center / cover,
+    radial-gradient(ellipse at 48% 40%, #0c1120 0%, #0c0f19 36%, var(--ink) 77%);
+}
+.sky i {
+  position: absolute;
+  top: var(--y);
+  left: var(--x);
+  width: 2px;
+  height: 2px;
+  border-radius: 50%;
+  background: var(--pale);
+  opacity: .45;
+  animation: shimmer 12s ease-in-out infinite alternate;
+}
+.sky i:nth-child(1) { --x: 29%; --y: 19%; }
+.sky i:nth-child(2) { --x: 61%; --y: 26%; animation-delay: -5s; }
+.sky i:nth-child(3) { --x: 75%; --y: 63%; animation-delay: -9s; }
+.sky i:nth-child(4) { --x: 17%; --y: 75%; animation-delay: -3s; }
+@keyframes shimmer { from { opacity: .22; } to { opacity: .72; } }
+
+header { position: fixed; inset: 0 0 auto; z-index: 3; transition: background .3s; }
+header.scrolled, header.open { background: #0e0e0ef5; }
+.head { width: min(100% - 2rem, 90rem); min-height: 4.5rem; margin: auto; display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.brand { display: inline-flex; align-items: center; gap: .5rem; color: var(--pale); text-decoration: none; letter-spacing: .17em; }
+.brand svg { width: 2.35rem; }
+nav { display: flex; align-items: center; gap: clamp(1rem, 2vw, 2.2rem); }
+nav a { font-size: .875rem; letter-spacing: .07em; text-decoration: none; }
+.menu { display: none; justify-content: center; align-items: center; width: 44px; height: 44px; padding: 0; background: none; border: 0; color: var(--pale); }
+.button { display: inline-flex; justify-content: center; align-items: center; min-height: 2.8rem; padding: .58rem 1.55rem; border: 1px solid #c9a24d99; background: transparent; color: var(--pale); text-decoration: none; font-size: .875rem; letter-spacing: .08em; transition: background .2s, border-color .2s; }
+.button:hover { background: #c9a24d15; border-color: var(--gold); }
+.buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: .9rem; }
+.link-note { margin-top: .4rem; }
+
+.hero { position: relative; display: grid; place-items: center; min-height: 100vh; min-height: 100svh; padding: 5.5rem 1.25rem 8rem; text-align: center; }
+.hero-logo { width: min(19.5rem, 66vw, max(11.25rem, 33svh)); margin: 0 auto 1.5rem; }
+.hero h1 { font-size: clamp(1.375rem, 3.9vw, 2.45rem); letter-spacing: .12em; }
+.hero p { margin-top: 1rem; color: var(--muted); font-size: clamp(.875rem, 1.8vw, 1rem); letter-spacing: .12em; }
+.hero-foot { position: absolute; inset: auto 1rem 1rem; display: grid; justify-items: center; }
+.dates { font-family: var(--serif); letter-spacing: .08em; }
+.scroll-cue { display: grid; place-items: center; width: 44px; height: 52px; }
+.scroll-cue::before { content: ""; width: 1px; height: 35px; background: linear-gradient(var(--gold), #c9a24d20); }
+
+.story { padding-block: clamp(6rem, 15vw, 13rem) clamp(2rem, 7vw, 7rem); }
+.verse, .intro, .horizon-copy { text-align: center; line-height: 2.35; }
+.verse p { margin: 0 auto; max-width: 25em; font-size: clamp(1rem, 2.12vw, 1.31rem); letter-spacing: .065em; }
+.verse p + p { margin-top: clamp(3.7rem, 8vw, 7rem); }
+.horizon { display: grid; grid-template-areas: "scene"; grid-template-columns: minmax(0, 1fr); isolation: isolate; }
+.horizon-art, .horizon-copy { grid-area: scene; }
+.horizon-art { position: relative; width: 100%; min-width: 0; aspect-ratio: 1440 / 570; min-height: 28rem; }
+.horizon-art :is(svg, img) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.horizon-copy { z-index: 1; align-self: end; padding-bottom: clamp(2.5rem, 6vw, 6rem); }
+.horizon-copy p { margin-top: 1.1rem; letter-spacing: .055em; }
+.deep-night, footer { background: #0808086b; }
+.rings { padding-top: clamp(5rem, 10vw, 9rem); }
+.intro p { margin-top: 1.3rem; }
+.catalog { margin-top: clamp(3.5rem, 7vw, 7rem); display: grid; gap: clamp(5rem, 10vw, 10rem); }
+.product {
+  display: grid;
+  grid-template-columns: minmax(0, 1.18fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(2.25rem, 7vw, 8rem);
+}
+.product:nth-child(even) { grid-template-columns: minmax(0, 1fr) minmax(0, 1.18fr); }
+.product:nth-child(even) .frame { grid-column: 2; grid-row: 1; }
+.product:nth-child(even) .product-copy { grid-column: 1; grid-row: 1; justify-self: end; }
+.frame { isolation: isolate; position: relative; width: 100%; aspect-ratio: 1; }
+.frame::before {
+  content: "";
+  position: absolute;
+  inset: 5%;
+  z-index: -1;
+  border-radius: 50%;
+  background: radial-gradient(circle, transparent 51%, #cfb78515 65%, transparent 73%);
+}
+.frame :is(svg, img) { width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 1rem .85rem #0009); }
+.product-copy h3 { font-size: clamp(1.8rem, 3.6vw, 2.9rem); color: var(--pale); }
+.product-copy p { margin: .8rem 0; }
+.traits, .folio { color: var(--pale); letter-spacing: .17em; font-size: .875rem; }
+.folio { display: block; margin-bottom: .95rem; }
+.product-copy .tradition { font-size: .875rem; }
+.product-copy .product-poem { margin-block: 1.5rem; line-height: 2.3; font-size: 1.125rem; letter-spacing: .065em; }
+.product-copy .button { margin-top: .65rem; }
+
+.diagnosis, .elements, .ritual, .calendar, .overview, .final { text-align: center; }
+.diagnosis h2 + p, .ritual h2 + p, .calendar h2 + p, .final h2 + p { margin-top: 1.5rem; }
+#birth-form { margin-top: 2rem; font-family: var(--sans); }
+#birth-form label { display: block; margin-bottom: .4rem; }
+.fields { display: flex; flex-wrap: wrap; justify-content: center; gap: .55rem; }
+#birth { max-width: 100%; min-height: 2.8rem; width: 13rem; padding: .45rem .7rem; background: #111116; border: 1px solid #a99466; border-radius: 0; }
+#birth-note { display: block; margin: 1rem auto 0; max-width: 36em; }
+#result-details { margin: 2.5rem auto 0; line-height: 2.35; }
+#result-text { color: var(--pale); font-size: 1.25rem; }
+#result-poem { margin: .65rem 0; }
+.elements { padding-block: 0 clamp(1rem, 3vw, 2.5rem); }
+.elements h2 { font-size: clamp(1.35rem, 2vw, 1.7rem); margin-bottom: 1rem; }
+.element-art { width: min(15rem, 75%); margin: 1.5rem auto 0; }
+
+.steps { list-style: none; padding: 0; margin: 3.5rem 0; display: grid; justify-items: center; gap: 2.2rem; }
+.steps li { display: grid; justify-items: center; gap: .75rem; max-width: 28em; }
+.steps strong { color: var(--pale); font-weight: 500; }
+.steps svg { width: 2.35rem; color: var(--gold); }
+.steps li:not(:last-child)::after { content: ""; width: 1px; height: 2rem; margin-top: .75rem; background: var(--rule); }
+.ritual .pb { margin-inline: auto; max-width: 34em; color: var(--muted); }
+
+.calendar-wrap { max-width: 50rem; }
+.calendar-wrap > div { max-width: 37rem; margin: auto; }
+.timeline { position: relative; list-style: none; margin: 3.8rem 0 0; padding: 0; text-align: left; }
+.timeline::before { content: ""; position: absolute; top: 0; bottom: 0; left: 50%; width: 1px; background: var(--rule); }
+.timeline li { position: relative; display: flex; flex-direction: column; width: 50%; min-height: 5rem; padding: .5rem 1.7rem 1rem; }
+.timeline li::before { content: ""; position: absolute; width: 5px; height: 5px; top: 1.7rem; border-radius: 50%; background: var(--gold); }
+.timeline li:nth-child(odd) { text-align: right; }
+.timeline li:nth-child(odd)::before { right: -3px; }
+.timeline li:nth-child(even) { margin-left: 50%; }
+.timeline li:nth-child(even)::before { left: -2px; }
+.timeline time { color: var(--pale); font: 500 2rem/1.1 var(--latin); font-variant-numeric: lining-nums tabular-nums; }
+.timeline span { font-size: .9375rem; }
+
+.strip { display: flex; margin-top: 2rem; padding: .5rem .35rem 1.15rem; align-items: stretch; overflow-x: auto; scrollbar-color: #a2834a #151515; }
+.tabs, .plain-tiles { display: flex; flex: 5; }
+.strip > a, .tabs button, .plain-tiles a {
+  flex: 1 0 0; min-width: 6.75rem; padding: .45rem .2rem .75rem; text-align: center;
+  border: 0; border-bottom: 1px solid var(--rule); background: transparent;
+  font-size: .875rem; text-decoration: none; white-space: nowrap;
+}
+.strip :is(button, a):focus-visible { outline-offset: -2px; }
+.strip svg { width: 100%; height: clamp(5.25rem, 10vw, 8rem); margin-bottom: .45rem; }
+.tabs button[aria-selected="true"] { color: var(--pale); border-bottom-color: var(--gold); }
+.collection-panels { margin-top: .75rem; font-size: .875rem; }
+.extras { max-width: 32rem; margin: 3rem auto 0; text-align: center; }
+.extras article { padding-inline: .5rem; }
+.extras h3 { color: var(--pale); margin-bottom: .75rem; }
+
+.faq h2 { text-align: center; margin-bottom: 2rem; }
+.faq details { border-top: 1px solid var(--rule); }
+.faq details:last-of-type { border-bottom: 1px solid var(--rule); }
+.faq summary { cursor: pointer; padding: .9rem .25rem; }
+.faq details p { margin: 0 1rem 1rem; color: var(--muted); }
+.material-note { margin-top: 3rem; }
+.material-note h3, footer h2 { color: var(--pale); font-size: 1.125rem; margin-bottom: .6rem; }
+.specs { margin: 1.2rem 0 0; }
+.specs div { display: grid; grid-template-columns: minmax(5.5em, 1fr) 4fr; gap: 1rem; padding-block: .55rem; border-top: 1px solid var(--rule); }
+.specs dd { margin: 0; color: var(--muted); }
+.material-note p, footer p { color: var(--muted); }
+.final svg { width: 2.85rem; margin: 0 auto 1.25rem; }
+.final .buttons { margin-top: 1.65rem; }
+footer { padding: 2.25rem 0 1.5rem; }
+footer .wrap { border-top: 1px solid var(--rule); padding-top: 2rem; }
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; margin-top: 1.5rem; font: .8125rem/1.8 var(--sans); color: var(--muted); }
+.foot a { display: inline-block; margin-right: 1.1rem; }
+@keyframes appear { from { opacity: 0; transform: translateY(.65rem); } to { opacity: 1; transform: translateY(0); } }
+.reveal { animation: appear 1.25s ease-out both; }
+
+@media (max-width: 900px) {
+  .js .menu { display: flex; }
+  .head { min-height: 3.85rem; flex-wrap: wrap; }
+  .js nav:not(.visible) { display: none; }
+  nav { flex-wrap: wrap; gap: .95rem; padding-block: .4rem 1rem; }
+  .js nav { flex-basis: 100%; }
+  .js nav a { min-height: 2.65rem; display: inline-flex; align-items: center; }
+}
+@media (max-width: 767px) {
+  .product, .product:nth-child(even) { grid-template-columns: minmax(0, 1fr); gap: .5rem; text-align: center; }
+  .product:nth-child(even) .frame, .product:nth-child(even) .product-copy { grid-column: auto; grid-row: auto; justify-self: auto; }
+  .frame { max-width: 27rem; margin-inline: auto; }
+  .timeline li { padding-inline: .8rem; }
+}
+@media (max-width: 400px) {
+  .verse p, .horizon-copy p { letter-spacing: .025em; }
+  .hero h1 { letter-spacing: .08em; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .sky i, .reveal { animation: none; }
+  header, .button { transition: none; }
+}
+.hero .buttons { margin-top: 2.4rem; }
+.hero-points { margin: 1.7rem auto 0; max-width: 42em; color: var(--muted); font: 400 .8125rem/1.9 var(--sans); letter-spacing: .07em; }
+.promise, .size, .flow { text-align: center; }
+.promise h2 + p, .size h2 + p { margin-top: 1.5rem; }
+.promises { display: grid; gap: 2.2rem; margin: 3.5rem auto 0; max-width: 68rem; text-align: left; }
+@media (min-width: 901px) { .promises { grid-template-columns: repeat(3, 1fr); gap: 2rem; } }
+.promise-card { border-top: 1px solid var(--rule); padding-top: 1.4rem; }
+.promise-card .num { display: block; color: var(--gold); font-size: 1.25rem; margin-bottom: .55rem; }
+.promise-card h3 { color: var(--pale); font-size: 1.05rem; margin-bottom: .6rem; }
+.promise-card p { color: var(--muted); font-size: .9375rem; }
+.stone-note { color: var(--muted); font-size: .875rem; border-left: 1px solid var(--rule); padding-left: .9rem; text-align: left; }
+.diag-link { font-size: .875rem; }
+.diag-points { list-style: none; padding: 0; margin: 1.6rem auto 0; display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem 1.8rem; }
+.diag-points li { color: var(--pale); letter-spacing: .07em; font-size: .9375rem; }
+.diag-points li::before { content: "✦"; color: var(--gold); font-size: .68em; margin-right: .55em; vertical-align: .18em; }
+.size-table { width: 100%; border-collapse: collapse; margin-top: 2.2rem; font-family: var(--sans); font-size: .9rem; }
+.size-table caption { caption-side: top; color: var(--muted); padding-bottom: .8rem; }
+.size-table th, .size-table td { border-top: 1px solid var(--rule); padding: .6rem .5rem; text-align: center; }
+.size-table th { color: var(--pale); font-weight: 500; }
+.size .note { margin: 1.6rem auto 0; max-width: 36em; color: var(--muted); font-size: .9375rem; text-align: left; }
+.sticky-cta { display: none; }
+@media (max-width: 900px) {
+.sticky-cta { display: flex; position: fixed; inset: auto 0 0; z-index: 4; gap: .6rem; padding: .6rem .8rem calc(.6rem + env(safe-area-inset-bottom)); background: #0e0e0ef5; border-top: 1px solid var(--rule); }
+.sticky-cta .button { flex: 1; padding-inline: .5rem; }
+body { padding-bottom: 4.4rem; }
+}
+.ring-defs { position: absolute; pointer-events: none; }
+</style>
+</head>
+<body id="top">
+<svg class="ring-defs" width="0" height="0" aria-hidden="true"><defs><path id="bead-glint" d="M-16-11q4-6 11-7" fill="none" stroke="#fff6df" stroke-width="1.6" stroke-linecap="round"/><radialGradient id="stone-genbu" cx=".34" cy=".25" r=".78"><stop offset="0" stop-color="#89867f"/><stop offset=".27" stop-color="#41403c"/><stop offset=".64" stop-color="#1d1d1b"/><stop offset="1" stop-color="#070707"/></radialGradient><clipPath id="clip-genbu"><circle r="25.1"/></clipPath><g id="grain-genbu"><path d="M-23-13Q-9-25 7-21" fill="none" stroke="#d6d3bf" opacity=".29" stroke-width="1.4"/></g><g id="art-genbu"><circle cx="280" cy="280" r="234" fill="none" stroke="#463a24"/><circle cx="280" cy="280" r="158" fill="none" stroke="#382f20"/><g transform="translate(466.0 280.0)"><circle r="25.7" fill="url(#stone-genbu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-genbu)"><g transform="rotate(-49)"><use href="#grain-genbu"/></g></g><use href="#bead-glint" opacity=".63"/></g>
+<g transform="translate(458.5 332.4)"><circle r="25.7" fill="url(#stone-genbu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-genbu)"><g transform="rotate(-10)"><use href="#grain-genbu"/></g></g><use href="#bead-glint" opacity=".63"/></g>
+<g transform="translate(436.5 380.6)"><circle r="25.7" fill="url(#stone-genbu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-genbu)"><g transform="rotate(29)"><use href="#grain-genbu"/></g></g><use href="#bead-glint" opacity=".63"/></g>
+<g transform="translate(401.8 420.6)"><circle r="25.7" fill="url(#stone-genbu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-genbu)"><g transform="rotate(-30)"><use href="#grain-genbu"/></g></g><use href="#bead-glint" opacity=".63"/></g>
+<g transform="translate(357.3 449.2)"><circle r="25.7" fill="url(#stone-genbu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-genbu)"><g transform="rotate(9)"><use href="#grain-genbu"/></g></g><use href="#bead-glint" opacity=".63"/></g>
+<g transform="translate(306.5 464.1)"><circle r="25.7" fill="url(#stone-genbu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-genbu)"><g transform="rotate(48)"><use href="#grain-genbu"/></g></g><use href="#bead-glint" opacity=".63"/></g>
+<g transform="translate(253.5 464.1)"><circle r="25.7" fill="url(#stone-genbu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-genbu)"><g transform="rotate(-11)"><use href="#grain-genbu"/></g></g><use href="#bead-glint" opacity=".63"/></g>
+<g transform="translate(202.7 449.2)"><circle r="25.7" fill="url(#stone-genbu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-genbu)"><g transform="rotate(28)"><use href="#grain-genbu"/></g></g><use href="#bead-glint" opacity=".63"/></g>
+<g transform="translate(158.2 420.6)"><circle r="25.7" fill="url(#stone-genbu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-genbu)"><g transform="rotate(-31)"><use href="#grain-genbu"/></g></g><use href="#bead-glint" opacity=".63"/></g>
+<g transform="translate(123.5 380.6)"><circle r="25.7" fill="url(#stone-genbu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-genbu)"><g transform="rotate(8)"><use href="#grain-genbu"/></g></g><use href="#bead-glint" opacity=".63"/></g>
+<g transform="translate(101.5 332.4)"><circle r="25.7" fill="url(#stone-genbu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-genbu)"><g transform="rotate(47)"><use href="#grain-genbu"/></g></g><use href="#bead-glint" opacity=".63"/></g>
+<g transform="translate(94.0 280.0)"><circle r="25.7" fill="url(#stone-genbu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-genbu)"><g transform="rotate(-12)"><use href="#grain-genbu"/></g></g><use href="#bead-glint" opacity=".63"/></g>
+<g transform="translate(101.5 227.6)"><circle r="25.7" fill="url(#stone-genbu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-genbu)"><g transform="rotate(27)"><use href="#grain-genbu"/></g></g><use href="#bead-glint" opacity=".63"/></g>
+<g transform="translate(123.5 179.4)"><circle r="25.7" fill="url(#stone-genbu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-genbu)"><g transform="rotate(-32)"><use href="#grain-genbu"/></g></g><use href="#bead-glint" opacity=".63"/></g>
+<g transform="translate(158.2 139.4)"><circle r="25.7" fill="url(#stone-genbu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-genbu)"><g transform="rotate(7)"><use href="#grain-genbu"/></g></g><use href="#bead-glint" opacity=".63"/></g>
+<g transform="translate(202.7 110.8)"><circle r="25.7" fill="url(#stone-genbu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-genbu)"><g transform="rotate(46)"><use href="#grain-genbu"/></g></g><use href="#bead-glint" opacity=".63"/></g>
+<g transform="translate(253.5 95.9)"><circle r="25.7" fill="url(#stone-genbu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-genbu)"><g transform="rotate(-13)"><use href="#grain-genbu"/></g></g><use href="#bead-glint" opacity=".63"/></g>
+<g transform="translate(306.5 95.9)"><circle r="25.7" fill="url(#stone-genbu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-genbu)"><g transform="rotate(26)"><use href="#grain-genbu"/></g></g><use href="#bead-glint" opacity=".63"/></g>
+<g transform="translate(357.3 110.8)"><circle r="25.7" fill="url(#stone-genbu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-genbu)"><g transform="rotate(-33)"><use href="#grain-genbu"/></g></g><use href="#bead-glint" opacity=".63"/></g>
+<g transform="translate(401.8 139.4)"><circle r="25.7" fill="url(#stone-genbu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-genbu)"><g transform="rotate(6)"><use href="#grain-genbu"/></g></g><use href="#bead-glint" opacity=".63"/></g>
+<g transform="translate(436.5 179.4)"><circle r="25.7" fill="url(#stone-genbu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-genbu)"><g transform="rotate(45)"><use href="#grain-genbu"/></g></g><use href="#bead-glint" opacity=".63"/></g>
+<g transform="translate(458.5 227.6)"><circle r="25.7" fill="url(#stone-genbu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-genbu)"><g transform="rotate(-14)"><use href="#grain-genbu"/></g></g><use href="#bead-glint" opacity=".63"/></g></g>
+<radialGradient id="stone-seiryu" cx=".34" cy=".25" r=".78"><stop offset="0" stop-color="#849fb6"/><stop offset=".27" stop-color="#3e5875"/><stop offset=".64" stop-color="#20354d"/><stop offset="1" stop-color="#0c1626"/></radialGradient><clipPath id="clip-seiryu"><circle r="25.1"/></clipPath><linearGradient id="sheen-seiryu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7c97b2" stop-opacity="0"/><stop offset=".42" stop-color="#9db4cb" stop-opacity=".35"/><stop offset=".53" stop-color="#c3daed" stop-opacity=".76"/><stop offset=".65" stop-color="#849fbb" stop-opacity=".32"/><stop offset="1" stop-color="#7c97b2" stop-opacity="0"/></linearGradient><g id="grain-seiryu"><path d="M-26-3Q0-9 26-3L26 4Q0-1-26 4Z" fill="url(#sheen-seiryu)"/></g><g id="art-seiryu"><circle cx="280" cy="280" r="234" fill="none" stroke="#463a24"/><circle cx="280" cy="280" r="158" fill="none" stroke="#382f20"/><g transform="translate(466.0 280.0)"><circle r="25.7" fill="url(#stone-seiryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-seiryu)"><g transform="rotate(-49)"><use href="#grain-seiryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(458.5 332.4)"><circle r="25.7" fill="url(#stone-seiryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-seiryu)"><g transform="rotate(-10)"><use href="#grain-seiryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(436.5 380.6)"><circle r="25.7" fill="url(#stone-seiryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-seiryu)"><g transform="rotate(29)"><use href="#grain-seiryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(401.8 420.6)"><circle r="25.7" fill="url(#stone-seiryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-seiryu)"><g transform="rotate(-30)"><use href="#grain-seiryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(357.3 449.2)"><circle r="25.7" fill="url(#stone-seiryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-seiryu)"><g transform="rotate(9)"><use href="#grain-seiryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(306.5 464.1)"><circle r="25.7" fill="url(#stone-seiryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-seiryu)"><g transform="rotate(48)"><use href="#grain-seiryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(253.5 464.1)"><circle r="25.7" fill="url(#stone-seiryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-seiryu)"><g transform="rotate(-11)"><use href="#grain-seiryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(202.7 449.2)"><circle r="25.7" fill="url(#stone-seiryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-seiryu)"><g transform="rotate(28)"><use href="#grain-seiryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(158.2 420.6)"><circle r="25.7" fill="url(#stone-seiryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-seiryu)"><g transform="rotate(-31)"><use href="#grain-seiryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(123.5 380.6)"><circle r="25.7" fill="url(#stone-seiryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-seiryu)"><g transform="rotate(8)"><use href="#grain-seiryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(101.5 332.4)"><circle r="25.7" fill="url(#stone-seiryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-seiryu)"><g transform="rotate(47)"><use href="#grain-seiryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(94.0 280.0)"><circle r="25.7" fill="url(#stone-seiryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-seiryu)"><g transform="rotate(-12)"><use href="#grain-seiryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(101.5 227.6)"><circle r="25.7" fill="url(#stone-seiryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-seiryu)"><g transform="rotate(27)"><use href="#grain-seiryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(123.5 179.4)"><circle r="25.7" fill="url(#stone-seiryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-seiryu)"><g transform="rotate(-32)"><use href="#grain-seiryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(158.2 139.4)"><circle r="25.7" fill="url(#stone-seiryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-seiryu)"><g transform="rotate(7)"><use href="#grain-seiryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(202.7 110.8)"><circle r="25.7" fill="url(#stone-seiryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-seiryu)"><g transform="rotate(46)"><use href="#grain-seiryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(253.5 95.9)"><circle r="25.7" fill="url(#stone-seiryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-seiryu)"><g transform="rotate(-13)"><use href="#grain-seiryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(306.5 95.9)"><circle r="25.7" fill="url(#stone-seiryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-seiryu)"><g transform="rotate(26)"><use href="#grain-seiryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(357.3 110.8)"><circle r="25.7" fill="url(#stone-seiryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-seiryu)"><g transform="rotate(-33)"><use href="#grain-seiryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(401.8 139.4)"><circle r="25.7" fill="url(#stone-seiryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-seiryu)"><g transform="rotate(6)"><use href="#grain-seiryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(436.5 179.4)"><circle r="25.7" fill="url(#stone-seiryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-seiryu)"><g transform="rotate(45)"><use href="#grain-seiryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(458.5 227.6)"><circle r="25.7" fill="url(#stone-seiryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-seiryu)"><g transform="rotate(-14)"><use href="#grain-seiryu"/></g></g><use href="#bead-glint" opacity=".35"/></g></g>
+<radialGradient id="stone-suzaku" cx=".34" cy=".25" r=".78"><stop offset="0" stop-color="#eaaa88"/><stop offset=".27" stop-color="#a54735"/><stop offset=".64" stop-color="#6c251f"/><stop offset="1" stop-color="#30120f"/></radialGradient><clipPath id="clip-suzaku"><circle r="25.1"/></clipPath><g id="grain-suzaku"><path d="M-24 0Q0-12 24-4m-49 9Q0-7 25 1m-44 11Q3 4 23 7" fill="none" stroke="#fbb59d" opacity=".21"/></g><g id="art-suzaku"><circle cx="280" cy="280" r="234" fill="none" stroke="#463a24"/><circle cx="280" cy="280" r="158" fill="none" stroke="#382f20"/><g transform="translate(466.0 280.0)"><circle r="25.7" fill="url(#stone-suzaku)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-suzaku)"><g transform="rotate(-49)"><use href="#grain-suzaku"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(458.5 332.4)"><circle r="25.7" fill="url(#stone-suzaku)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-suzaku)"><g transform="rotate(-10)"><use href="#grain-suzaku"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(436.5 380.6)"><circle r="25.7" fill="url(#stone-suzaku)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-suzaku)"><g transform="rotate(29)"><use href="#grain-suzaku"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(401.8 420.6)"><circle r="25.7" fill="url(#stone-suzaku)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-suzaku)"><g transform="rotate(-30)"><use href="#grain-suzaku"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(357.3 449.2)"><circle r="25.7" fill="url(#stone-suzaku)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-suzaku)"><g transform="rotate(9)"><use href="#grain-suzaku"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(306.5 464.1)"><circle r="25.7" fill="url(#stone-suzaku)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-suzaku)"><g transform="rotate(48)"><use href="#grain-suzaku"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(253.5 464.1)"><circle r="25.7" fill="url(#stone-suzaku)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-suzaku)"><g transform="rotate(-11)"><use href="#grain-suzaku"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(202.7 449.2)"><circle r="25.7" fill="url(#stone-suzaku)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-suzaku)"><g transform="rotate(28)"><use href="#grain-suzaku"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(158.2 420.6)"><circle r="25.7" fill="url(#stone-suzaku)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-suzaku)"><g transform="rotate(-31)"><use href="#grain-suzaku"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(123.5 380.6)"><circle r="25.7" fill="url(#stone-suzaku)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-suzaku)"><g transform="rotate(8)"><use href="#grain-suzaku"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(101.5 332.4)"><circle r="25.7" fill="url(#stone-suzaku)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-suzaku)"><g transform="rotate(47)"><use href="#grain-suzaku"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(94.0 280.0)"><circle r="25.7" fill="url(#stone-suzaku)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-suzaku)"><g transform="rotate(-12)"><use href="#grain-suzaku"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(101.5 227.6)"><circle r="25.7" fill="url(#stone-suzaku)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-suzaku)"><g transform="rotate(27)"><use href="#grain-suzaku"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(123.5 179.4)"><circle r="25.7" fill="url(#stone-suzaku)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-suzaku)"><g transform="rotate(-32)"><use href="#grain-suzaku"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(158.2 139.4)"><circle r="25.7" fill="url(#stone-suzaku)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-suzaku)"><g transform="rotate(7)"><use href="#grain-suzaku"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(202.7 110.8)"><circle r="25.7" fill="url(#stone-suzaku)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-suzaku)"><g transform="rotate(46)"><use href="#grain-suzaku"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(253.5 95.9)"><circle r="25.7" fill="url(#stone-suzaku)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-suzaku)"><g transform="rotate(-13)"><use href="#grain-suzaku"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(306.5 95.9)"><circle r="25.7" fill="url(#stone-suzaku)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-suzaku)"><g transform="rotate(26)"><use href="#grain-suzaku"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(357.3 110.8)"><circle r="25.7" fill="url(#stone-suzaku)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-suzaku)"><g transform="rotate(-33)"><use href="#grain-suzaku"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(401.8 139.4)"><circle r="25.7" fill="url(#stone-suzaku)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-suzaku)"><g transform="rotate(6)"><use href="#grain-suzaku"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(436.5 179.4)"><circle r="25.7" fill="url(#stone-suzaku)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-suzaku)"><g transform="rotate(45)"><use href="#grain-suzaku"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(458.5 227.6)"><circle r="25.7" fill="url(#stone-suzaku)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-suzaku)"><g transform="rotate(-14)"><use href="#grain-suzaku"/></g></g><use href="#bead-glint" opacity=".35"/></g></g>
+<radialGradient id="stone-koryu" cx=".34" cy=".25" r=".78"><stop offset="0" stop-color="#efd49a"/><stop offset=".27" stop-color="#b17b36"/><stop offset=".64" stop-color="#6d431b"/><stop offset="1" stop-color="#2f1d10"/></radialGradient><clipPath id="clip-koryu"><circle r="25.1"/></clipPath><g id="grain-koryu"><path d="M-30-7Q0-15 30-4M-29 7Q0-2 30 8M-28 16Q0 7 28 16" fill="none" stroke="#301910" stroke-width="4" opacity=".58"/><path d="M-29 2Q0-7 29 3M-29 12Q0 3 29 13" fill="none" stroke="#f4c36c" opacity=".55" stroke-width="1.4"/></g><g id="art-koryu"><circle cx="280" cy="280" r="234" fill="none" stroke="#463a24"/><circle cx="280" cy="280" r="158" fill="none" stroke="#382f20"/><g transform="translate(466.0 280.0)"><circle r="25.7" fill="url(#stone-koryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-koryu)"><g transform="rotate(-49)"><use href="#grain-koryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(458.5 332.4)"><circle r="25.7" fill="url(#stone-koryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-koryu)"><g transform="rotate(-10)"><use href="#grain-koryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(436.5 380.6)"><circle r="25.7" fill="url(#stone-koryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-koryu)"><g transform="rotate(29)"><use href="#grain-koryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(401.8 420.6)"><circle r="25.7" fill="url(#stone-koryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-koryu)"><g transform="rotate(-30)"><use href="#grain-koryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(357.3 449.2)"><circle r="25.7" fill="url(#stone-koryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-koryu)"><g transform="rotate(9)"><use href="#grain-koryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(306.5 464.1)"><circle r="25.7" fill="url(#stone-koryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-koryu)"><g transform="rotate(48)"><use href="#grain-koryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(253.5 464.1)"><circle r="25.7" fill="url(#stone-koryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-koryu)"><g transform="rotate(-11)"><use href="#grain-koryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(202.7 449.2)"><circle r="25.7" fill="url(#stone-koryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-koryu)"><g transform="rotate(28)"><use href="#grain-koryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(158.2 420.6)"><circle r="25.7" fill="url(#stone-koryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-koryu)"><g transform="rotate(-31)"><use href="#grain-koryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(123.5 380.6)"><circle r="25.7" fill="url(#stone-koryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-koryu)"><g transform="rotate(8)"><use href="#grain-koryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(101.5 332.4)"><circle r="25.7" fill="url(#stone-koryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-koryu)"><g transform="rotate(47)"><use href="#grain-koryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(94.0 280.0)"><circle r="25.7" fill="url(#stone-koryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-koryu)"><g transform="rotate(-12)"><use href="#grain-koryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(101.5 227.6)"><circle r="25.7" fill="url(#stone-koryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-koryu)"><g transform="rotate(27)"><use href="#grain-koryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(123.5 179.4)"><circle r="25.7" fill="url(#stone-koryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-koryu)"><g transform="rotate(-32)"><use href="#grain-koryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(158.2 139.4)"><circle r="25.7" fill="url(#stone-koryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-koryu)"><g transform="rotate(7)"><use href="#grain-koryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(202.7 110.8)"><circle r="25.7" fill="url(#stone-koryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-koryu)"><g transform="rotate(46)"><use href="#grain-koryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(253.5 95.9)"><circle r="25.7" fill="url(#stone-koryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-koryu)"><g transform="rotate(-13)"><use href="#grain-koryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(306.5 95.9)"><circle r="25.7" fill="url(#stone-koryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-koryu)"><g transform="rotate(26)"><use href="#grain-koryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(357.3 110.8)"><circle r="25.7" fill="url(#stone-koryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-koryu)"><g transform="rotate(-33)"><use href="#grain-koryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(401.8 139.4)"><circle r="25.7" fill="url(#stone-koryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-koryu)"><g transform="rotate(6)"><use href="#grain-koryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(436.5 179.4)"><circle r="25.7" fill="url(#stone-koryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-koryu)"><g transform="rotate(45)"><use href="#grain-koryu"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(458.5 227.6)"><circle r="25.7" fill="url(#stone-koryu)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-koryu)"><g transform="rotate(-14)"><use href="#grain-koryu"/></g></g><use href="#bead-glint" opacity=".35"/></g></g>
+<radialGradient id="stone-byakko" cx=".34" cy=".25" r=".78"><stop offset="0" stop-color="#fff7e4"/><stop offset=".27" stop-color="#ded4ba"/><stop offset=".64" stop-color="#a8a292"/><stop offset="1" stop-color="#615e56"/></radialGradient><clipPath id="clip-byakko"><circle r="25.1"/></clipPath><g id="grain-byakko"><path d="M-28 8Q-4-7 27-5M-29 10Q0-3 29-2" fill="none" stroke="#fff8eb" stroke-width="2" opacity=".29"/></g><g id="art-byakko"><circle cx="280" cy="280" r="234" fill="none" stroke="#463a24"/><circle cx="280" cy="280" r="158" fill="none" stroke="#382f20"/><g transform="translate(466.0 280.0)"><circle r="25.7" fill="url(#stone-byakko)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-byakko)"><g transform="rotate(-49)"><use href="#grain-byakko"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(458.5 332.4)"><circle r="25.7" fill="url(#stone-byakko)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-byakko)"><g transform="rotate(-10)"><use href="#grain-byakko"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(436.5 380.6)"><circle r="25.7" fill="url(#stone-byakko)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-byakko)"><g transform="rotate(29)"><use href="#grain-byakko"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(401.8 420.6)"><circle r="25.7" fill="url(#stone-byakko)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-byakko)"><g transform="rotate(-30)"><use href="#grain-byakko"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(357.3 449.2)"><circle r="25.7" fill="url(#stone-byakko)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-byakko)"><g transform="rotate(9)"><use href="#grain-byakko"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(306.5 464.1)"><circle r="25.7" fill="url(#stone-byakko)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-byakko)"><g transform="rotate(48)"><use href="#grain-byakko"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(253.5 464.1)"><circle r="25.7" fill="url(#stone-byakko)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-byakko)"><g transform="rotate(-11)"><use href="#grain-byakko"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(202.7 449.2)"><circle r="25.7" fill="url(#stone-byakko)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-byakko)"><g transform="rotate(28)"><use href="#grain-byakko"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(158.2 420.6)"><circle r="25.7" fill="url(#stone-byakko)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-byakko)"><g transform="rotate(-31)"><use href="#grain-byakko"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(123.5 380.6)"><circle r="25.7" fill="url(#stone-byakko)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-byakko)"><g transform="rotate(8)"><use href="#grain-byakko"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(101.5 332.4)"><circle r="25.7" fill="url(#stone-byakko)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-byakko)"><g transform="rotate(47)"><use href="#grain-byakko"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(94.0 280.0)"><circle r="25.7" fill="url(#stone-byakko)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-byakko)"><g transform="rotate(-12)"><use href="#grain-byakko"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(101.5 227.6)"><circle r="25.7" fill="url(#stone-byakko)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-byakko)"><g transform="rotate(27)"><use href="#grain-byakko"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(123.5 179.4)"><circle r="25.7" fill="url(#stone-byakko)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-byakko)"><g transform="rotate(-32)"><use href="#grain-byakko"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(158.2 139.4)"><circle r="25.7" fill="url(#stone-byakko)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-byakko)"><g transform="rotate(7)"><use href="#grain-byakko"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(202.7 110.8)"><circle r="25.7" fill="url(#stone-byakko)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-byakko)"><g transform="rotate(46)"><use href="#grain-byakko"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(253.5 95.9)"><circle r="25.7" fill="url(#stone-byakko)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-byakko)"><g transform="rotate(-13)"><use href="#grain-byakko"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(306.5 95.9)"><circle r="25.7" fill="url(#stone-byakko)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-byakko)"><g transform="rotate(26)"><use href="#grain-byakko"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(357.3 110.8)"><circle r="25.7" fill="url(#stone-byakko)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-byakko)"><g transform="rotate(-33)"><use href="#grain-byakko"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(401.8 139.4)"><circle r="25.7" fill="url(#stone-byakko)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-byakko)"><g transform="rotate(6)"><use href="#grain-byakko"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(436.5 179.4)"><circle r="25.7" fill="url(#stone-byakko)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-byakko)"><g transform="rotate(45)"><use href="#grain-byakko"/></g></g><use href="#bead-glint" opacity=".35"/></g>
+<g transform="translate(458.5 227.6)"><circle r="25.7" fill="url(#stone-byakko)" stroke="#090806" stroke-width=".65"/><g clip-path="url(#clip-byakko)"><g transform="rotate(-14)"><use href="#grain-byakko"/></g></g><use href="#bead-glint" opacity=".35"/></g></g></defs></svg>
+<div class="sky" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<a class="skip" href="#main">本文へ移動</a>
+<header>
+  <div class="head">
+    <a class="brand" href="#top"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-label="玄耀">
+<title>玄耀</title>
+
+<g fill="#C9A24D" color="#C9A24D">
+  <circle cx="500" cy="500" r="416" fill="none" stroke="currentColor" stroke-width="22"/>
+  <g transform="translate(500 356)">
+  <path fill-rule="evenodd" d="M 0 -153
+    A 76.5 76.5 0 0 1 0 0 A 76.5 76.5 0 0 0 0 153
+    A 153 153 0 0 0 0 -153 Z
+    M -23.715 76.5 a 23.715 23.715 0 1 0 47.43 0
+    a 23.715 23.715 0 1 0 -47.43 0 Z"/>
+  <circle cx="0" cy="-76.5" r="23.715"/>
+  <circle r="153" fill="none" stroke="currentColor" stroke-width="10"/>
+</g>
+  <g fill="currentColor" fill-rule="nonzero" stroke="none" transform="translate(276.698402 722.124151) scale(0.218387871 -0.218387871)"><path d="M949 570Q922 570 889.0 570.0Q856 570 819 571Q758 572 689.0 572.5Q620 573 551.0 570.5Q482 568 421 559Q420 553 425.0 547.5Q430 542 437 537Q442 532 446.5 527.5Q451 523 453 518Q435 487 417.5 451.0Q400 415 382.5 383.0Q365 351 346 330Q380 321 413.5 311.0Q447 301 478 288Q519 334 552.0 388.0Q585 442 614 500Q610 517 597.0 524.0Q584 531 578 545Q594 562 620.0 560.5Q646 559 671.0 545.5Q696 532 710.5 512.5Q725 493 719.5 473.5Q714 454 678 441Q650 397 619.0 356.0Q588 315 557 274Q604 266 635.5 243.5Q667 221 695.0 195.0Q723 169 757 149Q775 117 781.5 77.0Q788 37 796 -4Q789 -18 787.5 -28.5Q786 -39 781 -53Q771 -45 761.5 -43.5Q752 -42 742.5 -40.0Q733 -38 721 -28Q714 -22 709.0 -10.5Q704 1 698.0 12.0Q692 23 682 27Q676 30 643.5 28.0Q611 26 577 23Q562 22 548.5 21.0Q535 20 525 20Q458 17 397.5 10.5Q337 4 303 -22Q266 -17 240.5 9.0Q215 35 200 69Q200 77 204.5 78.5Q209 80 213 80Q218 80 220.0 81.5Q222 83 218 90Q250 68 277.0 70.5Q304 73 326 89Q349 106 368.5 131.0Q388 156 406.0 181.0Q424 206 442 222Q448 230 439.0 239.5Q430 249 412.5 257.0Q395 265 375.5 271.0Q356 277 342 278Q336 278 331.0 277.5Q326 277 321 276Q316 275 311.0 274.5Q306 274 300 274Q264 276 237.0 291.5Q210 307 193 319Q203 329 221.0 331.0Q239 333 259 333Q264 333 268.5 333.0Q273 333 278 333Q291 339 292.5 352.0Q294 365 300 378Q304 387 309.0 396.0Q314 405 319 415Q332 439 342.5 463.0Q353 487 354.5 508.0Q356 529 339 545Q311 548 285.5 540.0Q260 532 236 523Q216 515 196.5 509.0Q177 503 157 504Q130 506 113.5 521.5Q97 537 82.5 556.0Q68 575 46 587Q52 605 69.5 608.0Q87 611 106.5 606.5Q126 602 139 598Q142 601 147.0 601.5Q152 602 159 601Q163 601 168.0 601.0Q173 601 178 601Q214 602 253.0 609.5Q292 617 332 618Q373 620 412.5 620.5Q452 621 489 622Q494 633 493.0 649.0Q492 665 490 679Q489 685 489 688Q485 689 480.5 691.5Q476 694 471 696Q462 701 452.0 705.0Q442 709 432 705Q413 729 378 733Q381 750 395.0 750.5Q409 751 428 761Q433 763 448.0 770.5Q463 778 467 778Q499 772 511.0 769.0Q523 766 523 766Q537 762 548.5 752.0Q560 742 563 728Q564 721 562.5 717.5Q561 714 558 711Q556 709 554.5 706.5Q553 704 552 700Q551 695 551.0 689.0Q551 683 551 677Q552 667 551.5 655.0Q551 643 545 630Q571 628 610.5 629.5Q650 631 689 633Q715 634 738.5 635.0Q762 636 781 636Q786 637 786.5 643.0Q787 649 792 650Q810 660 833.0 651.5Q856 643 883 630Q887 628 891.0 626.0Q895 624 899 622Q902 621 908 618Q927 609 943.5 598.0Q960 587 949 570ZM664 97Q654 153 625.0 191.0Q596 229 557 257Q546 257 542 253Q540 248 541.5 246.5Q543 245 545 244Q550 241 549 236Q542 241 527.0 228.5Q512 216 503 205Q489 188 472.5 164.0Q456 140 441.0 116.5Q426 93 414 79Q425 79 437.0 78.5Q449 78 461 77Q509 75 561.0 76.5Q613 78 664 97Z" transform="translate(0 0)"/><path d="M945 -12Q948 -21 942.0 -28.5Q936 -36 930 -41Q910 -48 891.5 -46.5Q873 -45 855 -41Q800 -31 744.0 -35.5Q688 -40 633 -47Q621 -48 608.0 -50.0Q595 -52 583 -53Q572 -71 558.5 -72.5Q545 -74 533 -64Q518 -53 506.5 -32.0Q495 -11 493 8Q502 43 504.5 91.5Q507 140 508.5 196.0Q510 252 514 308Q496 306 485.5 294.5Q475 283 467.0 270.0Q459 257 446 248Q444 249 447 252Q450 256 449 259Q439 254 430.5 244.0Q422 234 408.5 222.0Q395 210 368 198Q367 201 363 201Q360 201 357.5 202.0Q355 203 354 209Q349 208 349.5 201.5Q350 195 351 189Q351 188 351 187Q380 186 411.5 172.5Q443 159 455 129Q455 124 453.0 122.0Q451 120 448 118Q442 115 442 110Q425 111 412.0 110.5Q399 110 388 110Q373 109 360.5 109.0Q348 109 336 114Q315 122 298.0 149.0Q281 176 276 198Q271 221 273.0 248.5Q275 276 278 304Q280 321 281.5 337.5Q283 354 283 370Q283 403 272 424Q266 424 261.5 423.5Q257 423 252 422Q245 420 242 420Q241 412 244.5 406.5Q248 401 252 397Q254 394 256.5 391.0Q259 388 260 384Q231 284 182.5 203.5Q134 123 77 51Q74 51 70.0 50.5Q66 50 62 50Q48 49 34.5 49.5Q21 50 15 60Q43 82 68.0 118.0Q93 154 115.0 196.0Q137 238 154 277Q155 280 158 287Q167 306 175.5 328.5Q184 351 185.5 370.5Q187 390 174 400Q150 382 127 382Q93 381 65.0 403.5Q37 426 26 449Q79 442 128.5 450.5Q178 459 220 477Q224 501 223.5 529.5Q223 558 222 589Q222 607 221.5 626.0Q221 645 221 664Q208 671 198.0 687.0Q188 703 181.5 719.5Q175 736 171 742Q187 754 212.0 751.0Q237 748 259.5 736.5Q282 725 290 710Q291 678 290.0 640.0Q289 602 284.5 564.5Q280 527 270 496Q280 494 291.0 493.0Q302 492 313 492Q342 490 367.0 485.0Q392 480 403 458Q378 448 355.0 445.5Q332 443 306 433Q321 417 333.0 400.5Q345 384 347 361Q349 347 348.0 331.0Q347 315 346 298Q344 278 343.0 256.5Q342 235 346 216Q382 242 410.0 275.5Q438 309 463.5 345.5Q489 382 517 415Q511 427 508.0 439.5Q505 452 509 468Q521 462 532.0 461.0Q543 460 553 470Q563 462 575.5 457.5Q588 453 599.0 446.0Q610 439 612 422Q596 412 583.0 397.0Q570 382 563 362Q580 358 594.0 359.0Q608 360 621 364Q648 372 666.0 392.5Q684 413 694 436Q691 453 681.5 461.0Q672 469 671 488Q701 490 735.5 481.0Q770 472 787 449Q781 430 767.5 417.0Q754 404 745 387Q763 385 780.0 385.5Q797 386 813 387Q839 388 863.0 387.5Q887 387 909 378Q906 355 886.0 347.0Q866 339 840 337Q832 337 824.0 336.5Q816 336 808 336Q790 336 773.0 335.0Q756 334 744 330Q749 317 749.0 298.5Q749 280 750 262Q777 274 806.5 269.5Q836 265 859 259Q863 258 866.5 257.0Q870 256 873 255Q875 242 865.5 234.0Q856 226 839 221Q820 216 796.0 213.5Q772 211 752 208Q745 199 744.5 184.5Q744 170 745 157Q745 152 745.0 147.5Q745 143 745 139Q751 138 759.5 138.0Q768 138 777 138Q788 139 799.5 139.0Q811 139 822 137Q839 134 850.5 127.5Q862 121 863 107Q844 91 811.0 89.5Q778 88 749 82Q749 78 749.0 73.5Q749 69 749 64Q749 49 749.0 35.0Q749 21 748 14Q751 14 755.0 15.0Q759 16 765 18Q771 21 778.5 23.5Q786 26 794 26Q822 27 850.5 19.0Q879 11 907 1Q916 -3 926.0 -6.0Q936 -9 945 -12ZM951 735Q948 729 945.0 724.0Q942 719 940 715Q933 705 929.5 695.0Q926 685 931 667Q927 664 924.0 659.5Q921 655 917 652Q919 629 914.5 611.0Q910 593 902 579Q904 563 901.5 554.0Q899 545 894 536Q898 522 894.5 511.5Q891 501 887 492Q884 487 882.0 482.0Q880 477 879 471Q859 459 839.0 468.0Q819 477 804 490Q806 501 807.0 511.5Q808 522 812 530Q794 526 779.5 518.0Q765 510 748.5 503.5Q732 497 709 497Q699 511 683.5 519.0Q668 527 663 546Q677 545 691.5 548.0Q706 551 720 555Q732 558 743.5 561.0Q755 564 766 564Q778 564 790.0 561.0Q802 558 812 548Q828 583 829.0 621.0Q830 659 837 703Q822 708 807.5 706.0Q793 704 779 701Q768 698 756.0 696.0Q744 694 732 695Q713 708 698.5 726.0Q684 744 672 765Q677 765 682.5 765.0Q688 765 693 765Q708 765 722.0 763.5Q736 762 744 750Q776 754 805.5 757.0Q835 760 856 779Q870 770 888.0 765.0Q906 760 923.0 754.0Q940 748 951 735ZM816 616Q798 609 779.5 604.0Q761 599 744 599Q719 599 697.5 609.0Q676 619 663 643Q659 636 659.0 624.0Q659 612 658 601Q656 569 654.0 539.0Q652 509 637 484Q620 481 609.5 471.5Q599 462 587 454Q587 454 586 455Q584 459 581.5 462.0Q579 465 573 464Q581 521 584.0 581.0Q587 641 593 694Q553 691 518.0 683.5Q483 676 454 676Q443 696 427.5 711.0Q412 726 404 749Q413 748 422.5 747.0Q432 746 442 745Q476 740 510.5 739.0Q545 738 577 755Q576 758 579 761Q581 764 581 766Q613 762 642.5 754.0Q672 746 688 723Q686 719 683.5 715.5Q681 712 678 708Q671 699 665.5 688.5Q660 678 662 661Q676 646 700 646Q709 646 718.5 647.0Q728 648 738 650Q746 651 754.0 652.0Q762 653 769 653Q786 653 798.5 646.0Q811 639 816 616ZM566 607Q549 595 524.0 588.0Q499 581 475.5 584.0Q452 587 437 603Q404 588 380.0 563.5Q356 539 330 516Q317 521 308.5 513.0Q300 505 300 505Q301 520 306.5 535.5Q312 551 319 568Q330 596 338.0 625.5Q346 655 338 685Q368 685 395.5 665.5Q423 646 435 617Q457 619 481.0 628.0Q505 637 524 638Q538 639 549.0 632.5Q560 626 566 607ZM687 292Q686 313 675.5 316.0Q665 319 648 320Q630 321 613.0 318.0Q596 315 579 312Q576 311 572.5 310.5Q569 310 566 309Q567 299 566.5 282.0Q566 265 566 252Q566 240 566 237Q598 239 625.5 245.0Q653 251 686 252Q688 259 688.0 268.0Q688 277 687 284Q687 290 687 292ZM684 201Q677 200 669.5 199.0Q662 198 655 196Q632 192 610.0 190.0Q588 188 569 194Q570 148 569 116Q592 116 622.5 119.0Q653 122 683 126Q685 143 685.5 166.0Q686 189 684 201ZM177 551Q178 546 177.0 541.5Q176 537 174 532Q172 526 171.0 519.5Q170 513 174 504Q146 500 128.0 512.5Q110 525 98.5 547.5Q87 570 80 596Q77 607 74.0 624.0Q71 641 71 641Q89 628 112.0 617.0Q135 606 154.0 591.5Q173 577 177 551ZM684 79Q659 72 627.0 73.5Q595 75 572 80Q570 62 570.0 48.0Q570 34 571 20Q571 15 571.0 9.0Q571 3 571 -3Q599 1 625.5 5.5Q652 10 683 11Q683 17 683.0 26.5Q683 36 683 47Q684 55 684.0 63.0Q684 71 684 79ZM558 524Q546 501 521.0 488.5Q496 476 469 476Q447 476 427.5 483.5Q408 491 395 507Q416 510 436.5 518.5Q457 527 476.5 535.0Q496 543 514 543Q539 545 558 524Z" transform="translate(1048 0)"/></g>
+  
+</g>
+</svg><span>玄耀</span></a>
+    <button class="menu" type="button" aria-label="メニューを開く" aria-controls="site-nav" aria-expanded="false"><svg viewBox="0 0 24 24" width="23" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor"/></svg></button>
+    <nav id="site-nav" aria-label="ページ内ナビゲーション">
+      <a href="#story">物語</a><a href="#rings">四神の環</a><a href="#diagnosis">診断</a><a href="#ritual">迎石の儀</a><a href="#size">サイズ</a><a href="#faq">よくある質問</a><a class="button primary" href="#" data-link="line" data-fallback="#line">LINEで先行案内</a>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-inner">
+      <svg class="hero-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-label="玄耀 GENYO">
+<title>玄耀 GENYO</title>
+
+<g fill="#C9A24D" color="#C9A24D">
+  <circle cx="500" cy="500" r="416" fill="none" stroke="currentColor" stroke-width="22"/>
+  <g transform="translate(500 292)">
+  <path fill-rule="evenodd" d="M 0 -124
+    A 62.0 62.0 0 0 1 0 0 A 62.0 62.0 0 0 0 0 124
+    A 124 124 0 0 0 0 -124 Z
+    M -19.22 62.0 a 19.22 19.22 0 1 0 38.44 0
+    a 19.22 19.22 0 1 0 -38.44 0 Z"/>
+  <circle cx="0" cy="-62.0" r="19.22"/>
+  <circle r="124" fill="none" stroke="currentColor" stroke-width="10"/>
+</g>
+  <g fill="currentColor" fill-rule="nonzero" stroke="none" transform="translate(314.461305 580.770126) scale(0.181989892 -0.181989892)"><path d="M949 570Q922 570 889.0 570.0Q856 570 819 571Q758 572 689.0 572.5Q620 573 551.0 570.5Q482 568 421 559Q420 553 425.0 547.5Q430 542 437 537Q442 532 446.5 527.5Q451 523 453 518Q435 487 417.5 451.0Q400 415 382.5 383.0Q365 351 346 330Q380 321 413.5 311.0Q447 301 478 288Q519 334 552.0 388.0Q585 442 614 500Q610 517 597.0 524.0Q584 531 578 545Q594 562 620.0 560.5Q646 559 671.0 545.5Q696 532 710.5 512.5Q725 493 719.5 473.5Q714 454 678 441Q650 397 619.0 356.0Q588 315 557 274Q604 266 635.5 243.5Q667 221 695.0 195.0Q723 169 757 149Q775 117 781.5 77.0Q788 37 796 -4Q789 -18 787.5 -28.5Q786 -39 781 -53Q771 -45 761.5 -43.5Q752 -42 742.5 -40.0Q733 -38 721 -28Q714 -22 709.0 -10.5Q704 1 698.0 12.0Q692 23 682 27Q676 30 643.5 28.0Q611 26 577 23Q562 22 548.5 21.0Q535 20 525 20Q458 17 397.5 10.5Q337 4 303 -22Q266 -17 240.5 9.0Q215 35 200 69Q200 77 204.5 78.5Q209 80 213 80Q218 80 220.0 81.5Q222 83 218 90Q250 68 277.0 70.5Q304 73 326 89Q349 106 368.5 131.0Q388 156 406.0 181.0Q424 206 442 222Q448 230 439.0 239.5Q430 249 412.5 257.0Q395 265 375.5 271.0Q356 277 342 278Q336 278 331.0 277.5Q326 277 321 276Q316 275 311.0 274.5Q306 274 300 274Q264 276 237.0 291.5Q210 307 193 319Q203 329 221.0 331.0Q239 333 259 333Q264 333 268.5 333.0Q273 333 278 333Q291 339 292.5 352.0Q294 365 300 378Q304 387 309.0 396.0Q314 405 319 415Q332 439 342.5 463.0Q353 487 354.5 508.0Q356 529 339 545Q311 548 285.5 540.0Q260 532 236 523Q216 515 196.5 509.0Q177 503 157 504Q130 506 113.5 521.5Q97 537 82.5 556.0Q68 575 46 587Q52 605 69.5 608.0Q87 611 106.5 606.5Q126 602 139 598Q142 601 147.0 601.5Q152 602 159 601Q163 601 168.0 601.0Q173 601 178 601Q214 602 253.0 609.5Q292 617 332 618Q373 620 412.5 620.5Q452 621 489 622Q494 633 493.0 649.0Q492 665 490 679Q489 685 489 688Q485 689 480.5 691.5Q476 694 471 696Q462 701 452.0 705.0Q442 709 432 705Q413 729 378 733Q381 750 395.0 750.5Q409 751 428 761Q433 763 448.0 770.5Q463 778 467 778Q499 772 511.0 769.0Q523 766 523 766Q537 762 548.5 752.0Q560 742 563 728Q564 721 562.5 717.5Q561 714 558 711Q556 709 554.5 706.5Q553 704 552 700Q551 695 551.0 689.0Q551 683 551 677Q552 667 551.5 655.0Q551 643 545 630Q571 628 610.5 629.5Q650 631 689 633Q715 634 738.5 635.0Q762 636 781 636Q786 637 786.5 643.0Q787 649 792 650Q810 660 833.0 651.5Q856 643 883 630Q887 628 891.0 626.0Q895 624 899 622Q902 621 908 618Q927 609 943.5 598.0Q960 587 949 570ZM664 97Q654 153 625.0 191.0Q596 229 557 257Q546 257 542 253Q540 248 541.5 246.5Q543 245 545 244Q550 241 549 236Q542 241 527.0 228.5Q512 216 503 205Q489 188 472.5 164.0Q456 140 441.0 116.5Q426 93 414 79Q425 79 437.0 78.5Q449 78 461 77Q509 75 561.0 76.5Q613 78 664 97Z" transform="translate(0 0)"/><path d="M945 -12Q948 -21 942.0 -28.5Q936 -36 930 -41Q910 -48 891.5 -46.5Q873 -45 855 -41Q800 -31 744.0 -35.5Q688 -40 633 -47Q621 -48 608.0 -50.0Q595 -52 583 -53Q572 -71 558.5 -72.5Q545 -74 533 -64Q518 -53 506.5 -32.0Q495 -11 493 8Q502 43 504.5 91.5Q507 140 508.5 196.0Q510 252 514 308Q496 306 485.5 294.5Q475 283 467.0 270.0Q459 257 446 248Q444 249 447 252Q450 256 449 259Q439 254 430.5 244.0Q422 234 408.5 222.0Q395 210 368 198Q367 201 363 201Q360 201 357.5 202.0Q355 203 354 209Q349 208 349.5 201.5Q350 195 351 189Q351 188 351 187Q380 186 411.5 172.5Q443 159 455 129Q455 124 453.0 122.0Q451 120 448 118Q442 115 442 110Q425 111 412.0 110.5Q399 110 388 110Q373 109 360.5 109.0Q348 109 336 114Q315 122 298.0 149.0Q281 176 276 198Q271 221 273.0 248.5Q275 276 278 304Q280 321 281.5 337.5Q283 354 283 370Q283 403 272 424Q266 424 261.5 423.5Q257 423 252 422Q245 420 242 420Q241 412 244.5 406.5Q248 401 252 397Q254 394 256.5 391.0Q259 388 260 384Q231 284 182.5 203.5Q134 123 77 51Q74 51 70.0 50.5Q66 50 62 50Q48 49 34.5 49.5Q21 50 15 60Q43 82 68.0 118.0Q93 154 115.0 196.0Q137 238 154 277Q155 280 158 287Q167 306 175.5 328.5Q184 351 185.5 370.5Q187 390 174 400Q150 382 127 382Q93 381 65.0 403.5Q37 426 26 449Q79 442 128.5 450.5Q178 459 220 477Q224 501 223.5 529.5Q223 558 222 589Q222 607 221.5 626.0Q221 645 221 664Q208 671 198.0 687.0Q188 703 181.5 719.5Q175 736 171 742Q187 754 212.0 751.0Q237 748 259.5 736.5Q282 725 290 710Q291 678 290.0 640.0Q289 602 284.5 564.5Q280 527 270 496Q280 494 291.0 493.0Q302 492 313 492Q342 490 367.0 485.0Q392 480 403 458Q378 448 355.0 445.5Q332 443 306 433Q321 417 333.0 400.5Q345 384 347 361Q349 347 348.0 331.0Q347 315 346 298Q344 278 343.0 256.5Q342 235 346 216Q382 242 410.0 275.5Q438 309 463.5 345.5Q489 382 517 415Q511 427 508.0 439.5Q505 452 509 468Q521 462 532.0 461.0Q543 460 553 470Q563 462 575.5 457.5Q588 453 599.0 446.0Q610 439 612 422Q596 412 583.0 397.0Q570 382 563 362Q580 358 594.0 359.0Q608 360 621 364Q648 372 666.0 392.5Q684 413 694 436Q691 453 681.5 461.0Q672 469 671 488Q701 490 735.5 481.0Q770 472 787 449Q781 430 767.5 417.0Q754 404 745 387Q763 385 780.0 385.5Q797 386 813 387Q839 388 863.0 387.5Q887 387 909 378Q906 355 886.0 347.0Q866 339 840 337Q832 337 824.0 336.5Q816 336 808 336Q790 336 773.0 335.0Q756 334 744 330Q749 317 749.0 298.5Q749 280 750 262Q777 274 806.5 269.5Q836 265 859 259Q863 258 866.5 257.0Q870 256 873 255Q875 242 865.5 234.0Q856 226 839 221Q820 216 796.0 213.5Q772 211 752 208Q745 199 744.5 184.5Q744 170 745 157Q745 152 745.0 147.5Q745 143 745 139Q751 138 759.5 138.0Q768 138 777 138Q788 139 799.5 139.0Q811 139 822 137Q839 134 850.5 127.5Q862 121 863 107Q844 91 811.0 89.5Q778 88 749 82Q749 78 749.0 73.5Q749 69 749 64Q749 49 749.0 35.0Q749 21 748 14Q751 14 755.0 15.0Q759 16 765 18Q771 21 778.5 23.5Q786 26 794 26Q822 27 850.5 19.0Q879 11 907 1Q916 -3 926.0 -6.0Q936 -9 945 -12ZM951 735Q948 729 945.0 724.0Q942 719 940 715Q933 705 929.5 695.0Q926 685 931 667Q927 664 924.0 659.5Q921 655 917 652Q919 629 914.5 611.0Q910 593 902 579Q904 563 901.5 554.0Q899 545 894 536Q898 522 894.5 511.5Q891 501 887 492Q884 487 882.0 482.0Q880 477 879 471Q859 459 839.0 468.0Q819 477 804 490Q806 501 807.0 511.5Q808 522 812 530Q794 526 779.5 518.0Q765 510 748.5 503.5Q732 497 709 497Q699 511 683.5 519.0Q668 527 663 546Q677 545 691.5 548.0Q706 551 720 555Q732 558 743.5 561.0Q755 564 766 564Q778 564 790.0 561.0Q802 558 812 548Q828 583 829.0 621.0Q830 659 837 703Q822 708 807.5 706.0Q793 704 779 701Q768 698 756.0 696.0Q744 694 732 695Q713 708 698.5 726.0Q684 744 672 765Q677 765 682.5 765.0Q688 765 693 765Q708 765 722.0 763.5Q736 762 744 750Q776 754 805.5 757.0Q835 760 856 779Q870 770 888.0 765.0Q906 760 923.0 754.0Q940 748 951 735ZM816 616Q798 609 779.5 604.0Q761 599 744 599Q719 599 697.5 609.0Q676 619 663 643Q659 636 659.0 624.0Q659 612 658 601Q656 569 654.0 539.0Q652 509 637 484Q620 481 609.5 471.5Q599 462 587 454Q587 454 586 455Q584 459 581.5 462.0Q579 465 573 464Q581 521 584.0 581.0Q587 641 593 694Q553 691 518.0 683.5Q483 676 454 676Q443 696 427.5 711.0Q412 726 404 749Q413 748 422.5 747.0Q432 746 442 745Q476 740 510.5 739.0Q545 738 577 755Q576 758 579 761Q581 764 581 766Q613 762 642.5 754.0Q672 746 688 723Q686 719 683.5 715.5Q681 712 678 708Q671 699 665.5 688.5Q660 678 662 661Q676 646 700 646Q709 646 718.5 647.0Q728 648 738 650Q746 651 754.0 652.0Q762 653 769 653Q786 653 798.5 646.0Q811 639 816 616ZM566 607Q549 595 524.0 588.0Q499 581 475.5 584.0Q452 587 437 603Q404 588 380.0 563.5Q356 539 330 516Q317 521 308.5 513.0Q300 505 300 505Q301 520 306.5 535.5Q312 551 319 568Q330 596 338.0 625.5Q346 655 338 685Q368 685 395.5 665.5Q423 646 435 617Q457 619 481.0 628.0Q505 637 524 638Q538 639 549.0 632.5Q560 626 566 607ZM687 292Q686 313 675.5 316.0Q665 319 648 320Q630 321 613.0 318.0Q596 315 579 312Q576 311 572.5 310.5Q569 310 566 309Q567 299 566.5 282.0Q566 265 566 252Q566 240 566 237Q598 239 625.5 245.0Q653 251 686 252Q688 259 688.0 268.0Q688 277 687 284Q687 290 687 292ZM684 201Q677 200 669.5 199.0Q662 198 655 196Q632 192 610.0 190.0Q588 188 569 194Q570 148 569 116Q592 116 622.5 119.0Q653 122 683 126Q685 143 685.5 166.0Q686 189 684 201ZM177 551Q178 546 177.0 541.5Q176 537 174 532Q172 526 171.0 519.5Q170 513 174 504Q146 500 128.0 512.5Q110 525 98.5 547.5Q87 570 80 596Q77 607 74.0 624.0Q71 641 71 641Q89 628 112.0 617.0Q135 606 154.0 591.5Q173 577 177 551ZM684 79Q659 72 627.0 73.5Q595 75 572 80Q570 62 570.0 48.0Q570 34 571 20Q571 15 571.0 9.0Q571 3 571 -3Q599 1 625.5 5.5Q652 10 683 11Q683 17 683.0 26.5Q683 36 683 47Q684 55 684.0 63.0Q684 71 684 79ZM558 524Q546 501 521.0 488.5Q496 476 469 476Q447 476 427.5 483.5Q408 491 395 507Q416 510 436.5 518.5Q457 527 476.5 535.0Q496 543 514 543Q539 545 558 524Z" transform="translate(1042 0)"/></g>
+  <g fill="currentColor" fill-rule="nonzero" stroke="none" transform="translate(379.194824 662.020671) scale(0.056636276 -0.056636276)"><path d="M416.599609375 -12Q329.69970703125 -12 261.38726806640625 13.2750244140625Q193.0748291015625 38.550048828125 145.76239013671875 83.10009765625Q98.449951171875 127.650146484375 73.7249755859375 186.06268310546875Q49 244.4752197265625 49 310.750244140625Q49 384.30029296875 77.86248779296875 443.88775634765625Q106.7249755859375 503.4752197265625 159.03741455078125 546.4251708984375Q211.349853515625 589.3751220703125 281.38726806640625 612.6875610351562Q351.4246826171875 636 433.7745361328125 636Q483.249755859375 636 530.69970703125 627.89990234375Q578.149658203125 619.7998046875 608.4246826171875 604.8746337890625Q618.3245849609375 600.8746337890625 619.6870727539062 598.2371215820312Q621.049560546875 595.599609375 622.049560546875 582.149658203125L634.7745361328125 450.5753173828125Q634.7745361328125 447.5753173828125 629.7745361328125 446.5753173828125Q624.7745361328125 445.5753173828125 622.7745361328125 449.30029296875Q614.6744384765625 474.350830078125 597.449462890625 503.40087890625Q580.2244873046875 532.450927734375 553.1870727539062 557.8882446289062Q526.149658203125 583.3255615234375 488.7998046875 599.9878540039062Q451.449951171875 616.650146484375 402.3751220703125 616.650146484375Q333.4246826171875 616.650146484375 277.21185302734375 582.0126342773438Q220.9990234375 547.3751220703125 187.93634033203125 483.10009765625Q154.8736572265625 418.8250732421875 154.8736572265625 329.550048828125Q154.8736572265625 261.400390625 174.8236083984375 202.53790283203125Q194.7735595703125 143.6754150390625 232.548583984375 98.93780517578125Q270.3236083984375 54.2001953125 323.0738525390625 29.18756103515625Q375.8240966796875 4.1749267578125 442.149658203125 4.1749267578125Q483.449951171875 4.1749267578125 508.23760986328125 14.2750244140625Q533.0252685546875 24.3751220703125 544.2128295898438 50.650146484375Q555.400390625 76.9251708984375 555.400390625 125.7249755859375Q555.400390625 173.7249755859375 549.6253662109375 196.2249755859375Q543.850341796875 218.7249755859375 521.8877563476562 225.7249755859375Q499.9251708984375 232.7249755859375 450.7249755859375 232.7249755859375Q444.7249755859375 232.7249755859375 444.7249755859375 240.7249755859375Q444.7249755859375 248.7249755859375 449.7249755859375 248.7249755859375Q517.5247802734375 244.7249755859375 572.149658203125 244.2249755859375Q626.7745361328125 243.7249755859375 687.1243896484375 246.7249755859375Q691.3994140625 246.7249755859375 691.7619018554688 239.7249755859375Q692.1243896484375 232.7249755859375 687.1243896484375 232.7249755859375Q667.9241943359375 233.7249755859375 658.9616088867188 226.2249755859375Q649.9990234375 218.7249755859375 647.7239990234375 193.7249755859375Q645.448974609375 168.7249755859375 645.448974609375 115.7249755859375Q645.448974609375 82.7249755859375 647.448974609375 66.7249755859375Q649.448974609375 50.7249755859375 650.948974609375 43.2249755859375Q652.448974609375 35.7249755859375 652.448974609375 27.7249755859375Q652.448974609375 21.7249755859375 650.448974609375 19.7249755859375Q648.448974609375 17.7249755859375 641.448974609375 15.7249755859375Q587.8240966796875 4 528.9742431640625 -4.0Q470.1243896484375 -12 416.599609375 -12Z" transform="translate(0 0)"/><path d="M475.849365234375 0H41.8250732421875Q39.10009765625 0 39.10009765625 6.0Q39.10009765625 12 41.8250732421875 12Q74.750244140625 12 90.850341796875 17.0Q106.950439453125 22 112.36297607421875 37.0Q117.7755126953125 52 117.7755126953125 81V544Q117.7755126953125 573 112.36297607421875 587.5Q106.950439453125 602 90.850341796875 607.5Q74.750244140625 613 41.8250732421875 613Q39.10009765625 613 39.10009765625 619.0Q39.10009765625 625 41.8250732421875 625H458.1243896484375Q467.849365234375 625 467.849365234375 616L469.849365234375 486.30029296875Q469.849365234375 484.0252685546875 464.71185302734375 483.30029296875Q459.5743408203125 482.5753173828125 458.1243896484375 485.5753173828125Q446.5247802734375 542.650146484375 411.550048828125 570.7001953125Q376.5753173828125 598.750244140625 319.5257568359375 598.750244140625H278.7998046875Q254.1243896484375 598.750244140625 239.61175537109375 593.3877563476562Q225.09912109375 588.0252685546875 218.96160888671875 575.3377075195312Q212.8240966796875 562.650146484375 212.8240966796875 541.6248779296875V85Q212.8240966796875 63.5247802734375 218.23663330078125 50.249755859375Q223.649169921875 36.9747314453125 235.98687744140625 31.249755859375Q248.3245849609375 25.5247802734375 270.10009765625 25.5247802734375H319.3265380859375Q386.8756103515625 25.5247802734375 428.9251708984375 58.349853515625Q470.9747314453125 91.1749267578125 488.849365234375 155.4246826171875Q489.5743408203125 158.4246826171875 495.21185302734375 157.19970703125Q500.849365234375 155.9747314453125 500.849365234375 153.69970703125Q496.849365234375 125.5247802734375 493.98687744140625 86.849853515625Q491.1243896484375 48.1749267578125 491.1243896484375 15Q491.1243896484375 0 475.849365234375 0ZM419.849365234375 226.30029296875Q419.849365234375 268.400390625 392.149658203125 290.38775634765625Q364.449951171875 312.3751220703125 307.750244140625 312.3751220703125H167.5247802734375V337.89990234375H309.30029296875Q364.7249755859375 337.89990234375 391.78717041015625 357.0247802734375Q418.849365234375 376.149658203125 418.849365234375 411.9747314453125Q418.849365234375 414.69970703125 424.48687744140625 414.69970703125Q430.1243896484375 414.69970703125 430.1243896484375 411.9747314453125Q430.1243896484375 380.0748291015625 429.6243896484375 362.26239013671875Q429.1243896484375 344.449951171875 429.1243896484375 325Q429.1243896484375 300.8250732421875 430.48687744140625 277.51263427734375Q431.849365234375 254.2001953125 431.849365234375 226.30029296875Q431.849365234375 224.30029296875 425.849365234375 224.30029296875Q419.849365234375 224.30029296875 419.849365234375 226.30029296875Z" transform="translate(945 0)"/><path d="M124.5247802734375 120.6744384765625V602L152.3245849609375 600V120.6744384765625Q152.3245849609375 68.2244873046875 172.949462890625 40.11224365234375Q193.5743408203125 12 233.3994140625 12Q235.6744384765625 12 235.6744384765625 6.0Q235.6744384765625 0 233.3994140625 0Q212.2244873046875 0 189.549560546875 1.0Q166.8746337890625 2 139.69970703125 2Q111.349853515625 2 84.63751220703125 1.0Q57.9251708984375 0 35.0252685546875 0Q32.30029296875 0 32.30029296875 6.0Q32.30029296875 12 35.0252685546875 12Q79.0252685546875 12 101.7750244140625 40.11224365234375Q124.5247802734375 68.2244873046875 124.5247802734375 120.6744384765625ZM632.599609375 -13.89990234375Q632.599609375 -16.6248779296875 627.9620971679688 -17.1248779296875Q623.3245849609375 -17.6248779296875 621.3245849609375 -16.6248779296875L139.6005859375 543Q104.150634765625 584 78.73809814453125 598.5Q53.3255615234375 613 28.6005859375 613Q26.3255615234375 613 26.3255615234375 619.0Q26.3255615234375 625 28.6005859375 625Q47.7755126953125 625 67.950439453125 624.0Q88.1253662109375 623 105.0252685546875 623Q134.9747314453125 623 159.43682861328125 624.0Q183.89892578125 625 197.148681640625 625Q210.148681640625 625 216.23614501953125 613.5Q222.3236083984375 602 246.048583984375 573L624.599609375 126.6229248046875ZM632.599609375 503.3255615234375V-13.89990234375L605.5247802734375 16.3751220703125V503.3255615234375Q605.5247802734375 555.7755126953125 585.1749267578125 584.3877563476562Q564.8250732421875 613 525 613Q523 613 523.0 619.0Q523 625 525 625Q546.449951171875 625 569.1248779296875 623.5Q591.7998046875 622 618.9747314453125 622Q644.8746337890625 622 670.049560546875 623.5Q695.2244873046875 625 716.3994140625 625Q718.6744384765625 625 718.6744384765625 619.0Q718.6744384765625 613 716.3994140625 613Q675.5743408203125 613 654.0869750976562 584.3877563476562Q632.599609375 555.7755126953125 632.599609375 503.3255615234375Z" transform="translate(1712 0)"/><path d="M312.2244873046875 281.30029296875 444.30029296875 497.7259521484375Q475.9251708984375 550.4256591796875 468.28765869140625 581.7128295898438Q460.650146484375 613 414.4752197265625 613Q411.750244140625 613 411.750244140625 619.0Q411.750244140625 625 414.4752197265625 625Q444.8250732421875 625 471.7249755859375 623.5Q498.6248779296875 622 543.149658203125 622Q568.149658203125 622 583.649658203125 623.5Q599.149658203125 625 621.149658203125 625Q623.149658203125 625 623.149658203125 619.0Q623.149658203125 613 621.149658203125 613Q599.7745361328125 613 572.8746337890625 597.4251708984375Q545.9747314453125 581.850341796875 519.7623901367188 554.6005859375Q493.550048828125 527.350830078125 470.9251708984375 490.3760986328125L331.849365234375 265.1253662109375ZM270.450927734375 273.1749267578125 108.8250732421875 518.80078125Q72.6754150390625 574.4752197265625 48.76287841796875 593.7376098632812Q24.850341796875 613 3.0748291015625 613Q0.0748291015625 613 0.0748291015625 619.0Q0.0748291015625 625 3.0748291015625 625Q18.6248779296875 625 35.58746337890625 623.5Q52.550048828125 622 68.10009765625 622Q95.8250732421875 622 125.48736572265625 622.5Q155.149658203125 623 181.58697509765625 624.0Q208.0242919921875 625 225.749267578125 625Q227.749267578125 625 227.749267578125 619.0Q227.749267578125 613 225.749267578125 613Q193.448974609375 613 186.43634033203125 596.0252685546875Q179.4237060546875 579.050537109375 196.8736572265625 553.4256591796875L350.2244873046875 318.449951171875ZM261.70068359375 310 356.749267578125 319V81Q356.749267578125 52 362.0242919921875 37.0Q367.29931640625 22 383.3994140625 17.0Q399.49951171875 12 432.4246826171875 12Q435.4246826171875 12 435.4246826171875 6.0Q435.4246826171875 0 432.4246826171875 0Q407.249755859375 0 376.43731689453125 1.0Q345.6248779296875 2 308.7249755859375 2Q273.550048828125 2 241.3751220703125 1.0Q209.2001953125 0 184.0252685546875 0Q181.750244140625 0 181.750244140625 6.0Q181.750244140625 12 184.0252685546875 12Q216.950439453125 12 233.550537109375 17.0Q250.150634765625 22 255.9256591796875 37.0Q261.70068359375 52 261.70068359375 81Z" transform="translate(2664 0)"/><path d="M366 -12Q294 -12 235.5 13.5Q177 39 135.5 84.0Q94 129 71.5 187.5Q49 246 49 312Q49 393 80.5 454.0Q112 515 164.0 555.5Q216 596 278.0 616.0Q340 636 401 636Q475 636 533.5 609.5Q592 583 633.0 538.0Q674 493 695.5 436.0Q717 379 717 319Q717 249 689.0 189.0Q661 129 612.5 84.0Q564 39 500.5 13.5Q437 -12 366 -12ZM399.8250732421875 11.6248779296875Q459.6754150390625 11.6248779296875 507.250732421875 43.76239013671875Q554.8260498046875 75.89990234375 582.5262451171875 138.31243896484375Q610.2264404296875 200.7249755859375 610.2264404296875 290.2750244140625Q610.2264404296875 383.10009765625 579.8887329101562 455.23760986328125Q549.551025390625 527.3751220703125 493.70068359375 568.8751220703125Q437.850341796875 610.3751220703125 360.449951171875 610.3751220703125Q262.5743408203125 610.3751220703125 209.1739501953125 540.550048828125Q155.7735595703125 470.7249755859375 155.7735595703125 348.1749267578125Q155.7735595703125 276 173.73614501953125 214.5Q191.69873046875 153 224.39892578125 107.2249755859375Q257.09912109375 61.449951171875 301.76190185546875 36.53741455078125Q346.4246826171875 11.6248779296875 399.8250732421875 11.6248779296875Z" transform="translate(3500 0)"/></g><path d="M 476.00 704.00 L 475.67 707.86 L 474.94 711.71 L 473.89 715.57 L 472.56 719.43 L 470.98 723.29 L 469.15 727.14 L 467.10 731.00 L 464.83 734.86 L 462.35 738.71 L 459.68 742.57 L 456.80 746.43 L 453.74 750.29 L 450.50 754.14 L 447.08 758.00 L 460.31 775.00 L 473.54 758.00 L 486.77 775.00 L 500.00 758.00 L 513.23 775.00 L 526.46 758.00 L 539.69 775.00 L 552.92 758.00 L 549.50 754.14 L 546.26 750.29 L 543.20 746.43 L 540.32 742.57 L 537.65 738.71 L 535.17 734.86 L 532.90 731.00 L 530.85 727.14 L 529.02 723.29 L 527.44 719.43 L 526.11 715.57 L 525.06 711.71 L 524.33 707.86 L 524.00 704.00 Z"/><path d="M 438.41 767.00 L 431.74 773.36 L 424.62 779.71 L 417.07 786.07 L 409.11 792.43 L 400.73 798.79 L 391.94 805.14 L 382.77 811.50 L 373.20 817.86 L 363.25 824.21 L 352.93 830.57 L 342.24 836.93 L 331.18 843.29 L 319.77 849.64 L 308.00 856.00 L 692.00 856.00 L 680.23 849.64 L 668.82 843.29 L 657.76 836.93 L 647.07 830.57 L 636.75 824.21 L 626.80 817.86 L 617.23 811.50 L 608.06 805.14 L 599.27 798.79 L 590.89 792.43 L 582.93 786.07 L 575.38 779.71 L 568.26 773.36 L 561.59 767.00 L 546.19 784.00 L 530.79 767.00 L 515.40 784.00 L 500.00 767.00 L 484.60 784.00 L 469.21 767.00 L 453.81 784.00 Z"/><path transform="translate(676 744) rotate(-25)" d="M 18.6667 -30.7824 A 36 36 0 1 0 18.6667 30.7824 A 31 31 0 1 1 18.6667 -30.7824 Z"/>
+</g>
+</svg>
+      <h1 id="hero-title">闇に宿り、内から耀く。</h1>
+      <p>暦と五行で、あなたの石を迎える。</p>
+      <div class="buttons"><a class="button primary" href="#" data-link="line" data-fallback="#line">LINEで先行案内を受け取る</a><a class="button" href="#diagnosis">九星診断で自分の石を調べる</a></div>
+      <p class="hero-points">実物写真でご紹介します ・ 石の処理はロットごとに明記します ・ すべての商品に、願い札と迎石の儀カードを添えます</p>
+    </div>
+    <div class="hero-foot">
+      <small class="dates"><time datetime="2026-12-22T20:00:00+09:00">12/22 冬至 20:00</time> 初公開 ・ <time datetime="2027-02-04T20:00:00+09:00">2/4 立春 <span data-public-price hidden>20:00 </span></time>発売</small>
+      <a class="scroll-cue" href="#story" aria-label="玄耀の物語へ"></a>
+    </div>
+  </section>
+  <section class="section story" id="story" aria-labelledby="story-title">
+    <div class="wrap">
+      <h2 id="story-title" class="sr-only">玄耀の物語</h2>
+      <div class="verse">
+        <p data-reveal>「玄」は、夜の奥にある深い闇。<br>「耀」は、内からこぼれる光。</p>
+        <p data-reveal>冬至を境に、陽は少しずつ帰ってくる。<br>その兆しを<br><ruby>一陽来復<rt>いちようらいふく</rt></ruby>と呼ぶ習わしがあります。</p>
+        <p data-reveal>新月には想いをひとつ、<br>満月には感謝を。<br>節気をたどり、<br>いまの季節に重なる石を迎える。</p>
+        <p data-reveal>手のひらに、小さなひと粒。<br>胸の内に、まだ名のない明かり。</p>
+      </div>
+    </div>
+  </section>
+  <section class="horizon" aria-labelledby="fuji-title">
+    <figure class="horizon-art">
+      <!-- 写真に差し替え: このSVGを富士の麓で撮影した風景の img（alt 付き）に置き換えます。figure と aspect-ratio はそのまま使えます。 -->
+      <svg viewBox="0 0 1440 570" preserveAspectRatio="xMidYMax slice" role="img" aria-label="夜空に浮かぶ細い月と富士のシルエット">
+        <defs><linearGradient id="ridge" x2="0%" y2="100%"><stop stop-color="#12151c"/><stop offset="1" stop-color="#080808" stop-opacity=".42"/></linearGradient></defs>
+        <path d="M0 570V493l107-11 137-26 119-39 118-55 94-60 85-69 25-27 25 6 27-7 26 8 30-5 87 80 95 71 99 49 119 38 131 27 116 17v80Z" fill="url(#ridge)"/>
+        <path d="m244 456 119-39 118-55 94-60 85-69 25-27 25 6 27-7 26 8 30-5 87 80 95 71 99 49 119 38" fill="none" stroke="#8a7756" stroke-opacity=".45"/>
+        <path d="m619 266 66-60 25 6 27-7 26 8 30-5 55 51-35-13-21 4-30-16-31 15-22-11-25 16-12-5Z" fill="#897f70" opacity=".2"/>
+        <g transform="translate(865 135) rotate(-23) scale(.65)" fill="#e3cf97"><path d="M18.6667-30.7824A36 36 0 1 0 18.6667 30.7824A31 31 0 1 1 18.6667-30.7824Z"/></g>
+      </svg>
+    </figure>
+    <div class="horizon-copy wrap" data-reveal>
+      <h2 id="fuji-title">富士の麓から</h2>
+      <p>山の稜線に、細い月。<br>この麓で、月と暦を見上げながら<br>季節に重ねて選んだ石をお届けします。</p>
+    </div>
+  </section>
+  <div class="deep-night">
+  <section class="section promise" id="promise" aria-labelledby="promise-title">
+    <div class="wrap">
+      <h2 id="promise-title">玄耀の三つの約束</h2>
+      <p>石を迎える時間を、確かなものにするために。</p>
+      <div class="promises">
+        <div class="promise-card"><span class="num">一</span><h3>季節と気の巡りを、暮らしの言葉で</h3><p>暦・月・五行を読みやすく伝え、難しい言葉には読みを添えます。季節の情景から、五行の色と石、ひと呼吸の習わしへご案内します。</p></div>
+        <div class="promise-card"><span class="num">二</span><h3>迎える石の素性を伝える</h3><p>実物写真と粒の大きさを示し、含浸・染色・加熱などの処理は、ロットごとに確認して明記します。ブレスレットは、対象条件を明記したうえで、無料でサイズ調整します。</p></div>
+        <div class="promise-card"><span class="num">三</span><h3>想いを託す時間を届ける</h3><p>石は和紙で包み、五行カードと迎石の儀カード、想いを一行書く和紙の願い札を、すべての商品に添えます。</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="section rings id="rings" aria-labelledby="rings-title">
+    <div class="wrap">
+      <div class="intro" data-reveal>
+        <h2 id="rings-title">四神の<ruby>環<rt>たまき</rt></ruby></h2>
+        <p>方角と季節に結びつくと伝わる、五つの色。<br>巡る気に想いを重ね、珠をひとつの輪に。</p>
+        <p>冬至の夜、最初にお見せするのは、<br>北の冬にちなんだ黒の環「玄武」。</p>
+      </div>
+      <div class="catalog">
+<article class="product" id="genbu" aria-labelledby="name-genbu" tabindex="-1">
+  <figure class="frame">
+    <!-- 写真に差し替え: 下のSVGを環「玄武」の実物写真の img（alt 付き）に置き換えます。figure と aspect-ratio はそのまま使えます。 -->
+    <svg viewBox="42 42 476 476" role="img" aria-label="環「玄武」の珠の輪を描いたイラスト"><use href="#art-genbu"/></svg>
+  </figure>
+  <div class="product-copy"><span class="folio">冬至に初公開</span><h3 id="name-genbu"><ruby>環<rt>たまき</rt></ruby>「<ruby>玄武<rt>げんぶ</rt></ruby>」</h3><p class="traits">水 ・ 北 ・ 冬</p><p class="tradition">玄武は北を司り、水と冬に結びつくと伝わります。</p><p class="product-poem">夜の底に、深い黒をひとつ。<br>冬の静けさを手首に。</p><p>ブラックアゲート 約8mm<br><small>染色あり。その他の処理はロットごとに確認して記載します。</small></p><p class="stone-note">石のプロフィール｜アゲート（瑪瑙）は石英の仲間です。縞模様や色の濃淡の出方は、珠ごとに異なります。</p><p class="price" data-public-price hidden>¥4,400 <small>（税込・送料込み）</small></p><p><time datetime="2027-02-04">2/4 立春</time> 発売</p><a class="button" href="#" data-link="base" aria-label="環「玄武」の商品ページを見る">詳しく見る</a><p class="diag-link"><a href="#diagnosis">自分の五行との対応を、九星診断で調べる</a></p></div>
+</article>
+<article class="product" id="seiryu" aria-labelledby="name-seiryu" tabindex="-1">
+  <figure class="frame">
+    <!-- 写真に差し替え: 下のSVGを環「青龍」の実物写真の img（alt 付き）に置き換えます。figure と aspect-ratio はそのまま使えます。 -->
+    <svg viewBox="42 42 476 476" role="img" aria-label="環「青龍」の珠の輪を描いたイラスト"><use href="#art-seiryu"/></svg>
+  </figure>
+  <div class="product-copy"><h3 id="name-seiryu"><ruby>環<rt>たまき</rt></ruby>「<ruby>青龍<rt>せいりゅう</rt></ruby>」</h3><p class="traits">木 ・ 東 ・ 春</p><p class="tradition">青龍は東を司り、木と春に結びつくと伝わります。</p><p class="product-poem">ほどける土に、春の青。<br>春のはじめを手首に。</p><p>ブルータイガーアイ 約8mm<br><small>処理はロットごとに確認して記載します。</small></p><p class="stone-note">石のプロフィール｜タイガーアイは石英の仲間です。光の向きによって、帯のような輝き（シャトヤンシー）が映ることがあります。</p><p class="price" data-public-price hidden>¥4,400 <small>（税込・送料込み）</small></p><p><time datetime="2027-02-04">2/4 立春</time> 発売</p><a class="button" href="#" data-link="base" aria-label="環「青龍」の商品ページを見る">詳しく見る</a><p class="diag-link"><a href="#diagnosis">自分の五行との対応を、九星診断で調べる</a></p></div>
+</article>
+<article class="product" id="suzaku" aria-labelledby="name-suzaku" tabindex="-1">
+  <figure class="frame">
+    <!-- 写真に差し替え: 下のSVGを環「朱雀」の実物写真の img（alt 付き）に置き換えます。figure と aspect-ratio はそのまま使えます。 -->
+    <svg viewBox="42 42 476 476" role="img" aria-label="環「朱雀」の珠の輪を描いたイラスト"><use href="#art-suzaku"/></svg>
+  </figure>
+  <div class="product-copy"><h3 id="name-suzaku"><ruby>環<rt>たまき</rt></ruby>「<ruby>朱雀<rt>すざく</rt></ruby>」</h3><p class="traits">火 ・ 南 ・ 夏</p><p class="tradition">朱雀は南を司り、火と夏に結びつくと伝わります。</p><p class="product-poem">夏の光が残した、朱いひと色。<br>陽ざしの余韻を手首に。</p><p>レッドアゲート 約8mm<br><small>処理はロットごとに確認して記載します。</small></p><p class="stone-note">石のプロフィール｜レッドアゲートは石英の仲間です。朱の濃淡や縞の出方は、一粒ごとに異なります。</p><p class="price" data-public-price hidden>¥4,400 <small>（税込・送料込み）</small></p><p><time datetime="2027-02-04">2/4 立春</time> 発売</p><a class="button" href="#" data-link="base" aria-label="環「朱雀」の商品ページを見る">詳しく見る</a><p class="diag-link"><a href="#diagnosis">自分の五行との対応を、九星診断で調べる</a></p></div>
+</article>
+<article class="product" id="koryu" aria-labelledby="name-koryu" tabindex="-1">
+  <figure class="frame">
+    <!-- 写真に差し替え: 下のSVGを環「黄龍」の実物写真の img（alt 付き）に置き換えます。figure と aspect-ratio はそのまま使えます。 -->
+    <svg viewBox="42 42 476 476" role="img" aria-label="環「黄龍」の珠の輪を描いたイラスト"><use href="#art-koryu"/></svg>
+  </figure>
+  <div class="product-copy"><h3 id="name-koryu"><ruby>環<rt>たまき</rt></ruby>「<ruby>黄龍<rt>こうりゅう</rt></ruby>」</h3><p class="traits">土 ・ 中央 ・ 土用</p><p class="tradition">黄龍は中央を司り、土と土用に結びつくと伝わります。</p><p class="product-poem">季節の継ぎ目に、ほどける黄金。<br>移ろいの色を手首に。</p><p>イエロータイガーアイ 約8mm<br><small>処理はロットごとに確認して記載します。</small></p><p class="stone-note">石のプロフィール｜イエロータイガーアイは石英の仲間です。黄金色の帯のような輝きが、光の向きで映ることがあります。</p><p class="price" data-public-price hidden>¥4,400 <small>（税込・送料込み）</small></p><p><time datetime="2027-02-04">2/4 立春</time> 発売</p><a class="button" href="#" data-link="base" aria-label="環「黄龍」の商品ページを見る">詳しく見る</a><p class="diag-link"><a href="#diagnosis">自分の五行との対応を、九星診断で調べる</a></p></div>
+</article>
+<article class="product" id="byakko" aria-labelledby="name-byakko" tabindex="-1">
+  <figure class="frame">
+    <!-- 写真に差し替え: 下のSVGを環「白虎」の実物写真の img（alt 付き）に置き換えます。figure と aspect-ratio はそのまま使えます。 -->
+    <svg viewBox="42 42 476 476" role="img" aria-label="環「白虎」の珠の輪を描いたイラスト"><use href="#art-byakko"/></svg>
+  </figure>
+  <div class="product-copy"><h3 id="name-byakko"><ruby>環<rt>たまき</rt></ruby>「<ruby>白虎<rt>びゃっこ</rt></ruby>」</h3><p class="traits">金 ・ 西 ・ 秋</p><p class="tradition">白虎は西を司り、金と秋に結びつくと伝わります。</p><p class="product-poem">西の空が澄んでいくころ。<br>秋の淡い白を手首に。</p><p>ホワイトアゲート 約8mm<br><small>処理はロットごとに確認して記載します。</small></p><p class="stone-note">石のプロフィール｜ホワイトアゲートは石英の仲間です。乳白の濃淡や透け感は、一粒ごとに異なります。</p><p class="price" data-public-price hidden>¥4,400 <small>（税込・送料込み）</small></p><p><time datetime="2027-02-04">2/4 立春</time> 発売</p><a class="button" href="#" data-link="base" aria-label="環「白虎」の商品ページを見る">詳しく見る</a><p class="diag-link"><a href="#diagnosis">自分の五行との対応を、九星診断で調べる</a></p></div>
+</article>
+      </div>
+    </div>
+  </section>
+  <section class="section diagnosis" id="diagnosis" aria-labelledby="diagnosis-title">
+    <div class="wrap narrow">
+      <div><h2 id="diagnosis-title">九星診断</h2><p>生年月日から本命星と五行を調べ、対応する環をご案内します。</p><ul class="diag-points"><li>本命星が分かります</li><li>自分の五行が分かります</li><li>五行に対応する環をご案内します</li></ul><p><a class="button" href="kyusei/">詳しい九星診断へ</a></p></div>
+      <div>
+        <form id="birth-form" autocomplete="off" hidden>
+          <label for="birth">生年月日</label>
+          <div class="fields"><input id="birth" type="date" min="0002-01-01" max="9999-12-31" required aria-describedby="birth-note"><button class="button primary" type="submit">本命星を調べる</button></div>
+          <small id="birth-note">生年月日は送信・保存しません。2月4日を年の区切りとする簡易診断です。2月3〜5日生まれの方は、生まれ年の立春の日時もご確認ください。</small>
+        </form>
+        <noscript><p>診断にはJavaScriptが必要です。</p></noscript>
+        <div id="result" aria-live="polite"><div id="result-details" class="pb" hidden><p id="result-text"></p><p id="result-poem"></p><a id="result-link" href="#rings">おすすめの環を見る</a></div></div>
+      </div>
+    </div>
+  </section>
+  <section class="elements" id="elements" aria-labelledby="elements-title">
+    <div class="wrap narrow">
+      <div><h2 id="elements-title">五行と石</h2><p>木が火を生み、火は土へ。土から金が生まれ、金は水へ、水は木を育てる。この順に気が巡ると考えるのが、五行の「相生」です。</p><p class="muted">青龍の青、朱雀の赤、黄龍の黄金色、白虎の乳白、玄武の黒。五つの色に、それぞれの季節を重ねました。</p></div>
+      <svg class="element-art" viewBox="0 0 380 350" role="img" aria-label="相生の巡り。木から火、土、金、水、そして木へ">
+        <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="5" refY="3" orient="auto"><path d="M0 0l6 3-6 3" fill="none" stroke="#c9a24d"/></marker></defs>
+        <g fill="none" stroke="#8d713a" marker-end="url(#arrow)"><path d="M220 53q62 15 87 55"/><path d="M323 157q15 61-26 101"/><path d="M246 298q-56 26-109 0"/><path d="M84 260q-41-41-26-100"/><path d="M73 105q33-42 86-53"/></g>
+        <g fill="#16140f" stroke="#8d713a"><circle cx="190" cy="47" r="24"/><circle cx="317" cy="130" r="24"/><circle cx="276" cy="281" r="24"/><circle cx="103" cy="281" r="24"/><circle cx="63" cy="130" r="24"/></g>
+        <g text-anchor="middle" dominant-baseline="central" font-size="23" font-family="serif"><text x="190" y="47" fill="#96c2b4">木</text><text x="317" y="130" fill="#e29285">火</text><text x="276" y="281" fill="#d8b36e">土</text><text x="103" y="281" fill="#ded5c3">金</text><text x="63" y="130" fill="#acbad6">水</text><text x="190" y="171" fill="#e3cf97">相生の巡り</text></g>
+      </svg>
+    </div>
+  </section>
+  <section class="section ritual" id="ritual" aria-labelledby="ritual-title">
+    <div class="wrap narrow">
+      <h2 id="ritual-title"><ruby>迎石<rt>むかえいし</rt></ruby>の儀</h2><p>石が届いたら、初めて向き合うひとときに。玄耀が提案する四つの習わしです。</p>
+      <ol class="steps">
+        <li><strong>一</strong><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 24V13a2 2 0 0 1 4 0v8m0-3V8a2 2 0 0 1 4 0v12m0-4V6a2 2 0 0 1 4 0v15m0-4V9a2 2 0 0 1 4 0v17l5-6a3 3 0 0 1 5 3l-6 11c-2 3-4 5-4 10H15v-5l-5-11c-1-3 0-5 2-4Z" fill="none" stroke="currentColor"/></svg>手を洗い、窓辺で深呼吸を三回。</li>
+        <li><strong>二</strong><svg viewBox="0 0 48 48" aria-hidden="true"><path d="m5 24 9-14 21 1 8 14-19 17ZM5 24l38 1M14 10l4 14 6 18 7-17 4-14m-21-1 17 15M18 24l17-13" fill="none" stroke="currentColor"/></svg>石を両手で包み、自分の五行の色を思い浮かべる。</li>
+        <li><strong>三</strong><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M9 5h25v38H9Zm7 10h11m-11 7h8m-8 7h6m9 1 11-15 3 2-11 15-5 2Z" fill="none" stroke="currentColor"/></svg>願い札の裏に、これからの季節に育てたい想いを一行書く。</li>
+        <li><strong>四</strong><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M33 7A18 18 0 1 0 41 31 17 17 0 0 1 33 7Z" fill="none" stroke="currentColor"/></svg>札を石の下に一晩置き、翌朝から身に着ける。置き石はお好きな場所へ。</li>
+      </ol>
+      <p class="pb">願い札は、すべての商品に添える和紙の小さな札。表に節気と五行、裏には想いを書く余白があります。</p>
+    </div>
+  </section>
+  <section class="section calendar" id="calendar" aria-labelledby="calendar-title">
+    <div class="wrap calendar-wrap">
+      <div><h2 id="calendar-title">月と節気の暦</h2><p>新月には、これから育てたい想いを一行に。満月には、受け取ったものに感謝し、手放したいことを見つめる。月を節目に、暮らしを振り返る習わしです。</p><p class="muted">2026年12月〜2027年2月・日本時間</p></div>
+      <ol class="timeline">
+        <li><time datetime="2026-12-09">12/9</time><span>新月 <small>09:52</small></span></li>
+        <li><time datetime="2026-12-22">12/22</time><span><b>冬至 20:00</b>　環「玄武」初公開・LINE登録受付開始</span></li>
+        <li><time datetime="2026-12-24">12/24</time><span>満月 <small>10:28</small></span></li>
+        <li><time datetime="2027-01-08">1/8</time><span>新月 <small>05:24</small></span></li>
+        <li><time datetime="2027-01-20">1/20</time><span><b>大寒 20:00</b>　LINE先行案内</span></li>
+        <li><time datetime="2027-01-21">1/21</time><span>価格・発売日時の一般公開</span></li>
+        <li><time datetime="2027-01-22">1/22</time><span>満月 <small>21:17</small></span></li>
+        <li><time datetime="2027-02-03">2/3</time><span>節分</span></li>
+        <li><time datetime="2027-02-04">2/4</time><span><b>立春<span data-public-price hidden> 20:00</span></b>　四神の環 5本同時発売</span></li>
+        <li><time datetime="2027-02-07">2/7</time><span>新月 <small>00:56</small> ・旧暦の元日</span></li>
+      </ol>
+    </div>
+  </section>
+  <section class="section overview" id="collection" aria-labelledby="collection-title">
+    <div class="wrap">
+      <h2 id="collection-title">コレクション</h2>
+      <div class="strip">
+        <div class="plain-tiles"><a class="plain-tile" href="#genbu"><svg viewBox="42 42 476 476" aria-hidden="true"><use href="#art-genbu"/></svg>環「玄武」</a>
+<a class="plain-tile" href="#seiryu"><svg viewBox="42 42 476 476" aria-hidden="true"><use href="#art-seiryu"/></svg>環「青龍」</a>
+<a class="plain-tile" href="#suzaku"><svg viewBox="42 42 476 476" aria-hidden="true"><use href="#art-suzaku"/></svg>環「朱雀」</a>
+<a class="plain-tile" href="#koryu"><svg viewBox="42 42 476 476" aria-hidden="true"><use href="#art-koryu"/></svg>環「黄龍」</a>
+<a class="plain-tile" href="#byakko"><svg viewBox="42 42 476 476" aria-hidden="true"><use href="#art-byakko"/></svg>環「白虎」</a></div>
+        <div class="tabs" role="tablist" aria-label="四神の環を選ぶ" hidden><button type="button" role="tab" id="tab-genbu" aria-controls="preview-genbu" aria-selected="true" tabindex="0" data-name="玄武"><svg viewBox="42 42 476 476" aria-hidden="true"><use href="#art-genbu"/></svg>環「玄武」</button>
+<button type="button" role="tab" id="tab-seiryu" aria-controls="preview-seiryu" aria-selected="false" tabindex="-1" data-name="青龍"><svg viewBox="42 42 476 476" aria-hidden="true"><use href="#art-seiryu"/></svg>環「青龍」</button>
+<button type="button" role="tab" id="tab-suzaku" aria-controls="preview-suzaku" aria-selected="false" tabindex="-1" data-name="朱雀"><svg viewBox="42 42 476 476" aria-hidden="true"><use href="#art-suzaku"/></svg>環「朱雀」</button>
+<button type="button" role="tab" id="tab-koryu" aria-controls="preview-koryu" aria-selected="false" tabindex="-1" data-name="黄龍"><svg viewBox="42 42 476 476" aria-hidden="true"><use href="#art-koryu"/></svg>環「黄龍」</button>
+<button type="button" role="tab" id="tab-byakko" aria-controls="preview-byakko" aria-selected="false" tabindex="-1" data-name="白虎"><svg viewBox="42 42 476 476" aria-hidden="true"><use href="#art-byakko"/></svg>環「白虎」</button></div>
+        <a class="plain-tile" href="#risshun">          <svg viewBox="0 0 440 275" aria-hidden="true">
+            <defs><linearGradient id="paper"><stop stop-color="#51402a"/><stop offset=".55" stop-color="#ac8a50"/><stop offset="1" stop-color="#6b5433"/></linearGradient></defs>
+            <g transform="rotate(-12 195 131)"><path d="M126 47h148l9 144-13 20H134l-13-18Z" fill="url(#paper)" stroke="#d0ae6b"/><path d="m126 47 13 37h126l9-37M139 84l-5 127m131-127 5 127m-139-20h142" fill="none" stroke="#e1c385" opacity=".7"/><rect x="174" y="94" width="50" height="83" fill="#262016" stroke="#d5b577"/><text x="199" y="126" fill="#e3cf97" text-anchor="middle" font-family="serif" font-size="20">立<tspan x="199" dy="28">春</tspan></text></g>
+            <g stroke-width="1"><path d="m253 204 13-12 19 2 7 11-13 15-22-2Z" fill="#587760" stroke="#9fb39b"/><path d="m303 175 13-9 15 7 3 14-22 5-11-7Z" fill="#768269" stroke="#c1c6a6"/><path d="m298 217 15-11 16 4 5 12-13 13-21-3Z" fill="#bdb4a2" stroke="#eee2ca"/><path d="m342 198 14-8 13 9-3 13-18 2Z" fill="#455f4c" stroke="#9eb4a1"/><path d="m346 228 15-9 15 5 2 12-20 8Z" fill="#b3a78e" stroke="#e5d6b6"/><path d="m259 205 17-4 9-7m27 36 6-12 12-8m24 29 6-11 16-4" fill="none" stroke="#eee6ca" opacity=".64"/></g>
+          </svg>石「立春」</a>
+      </div>
+      <div class="collection-panels"><div id="preview-genbu" role="tabpanel" aria-labelledby="tab-genbu" hidden><a href="#genbu">環「玄武」の紹介へ</a></div>
+<div id="preview-seiryu" role="tabpanel" aria-labelledby="tab-seiryu" hidden><a href="#seiryu">環「青龍」の紹介へ</a></div>
+<div id="preview-suzaku" role="tabpanel" aria-labelledby="tab-suzaku" hidden><a href="#suzaku">環「朱雀」の紹介へ</a></div>
+<div id="preview-koryu" role="tabpanel" aria-labelledby="tab-koryu" hidden><a href="#koryu">環「黄龍」の紹介へ</a></div>
+<div id="preview-byakko" role="tabpanel" aria-labelledby="tab-byakko" hidden><a href="#byakko">環「白虎」の紹介へ</a></div></div>
+      <div class="extras">
+        <article id="risshun">          <h3>石「立春」</h3><p>石「節気」シリーズの一品。アベンチュリンと水晶のさざれ石を和紙の小袋に。Yahoo!フリマで取り扱います。</p><p data-public-price hidden>¥1,800（税込・送料込み）</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="section size" id="size" aria-labelledby="size-title">
+    <div class="wrap narrow">
+      <h2 id="size-title">サイズの選び方</h2>
+      <p>ブレスレットは、手首に合う内周で選ぶことが大切です。測り方と目安をまとめました。</p>
+      <ol class="steps">
+        <li><strong>一</strong>手首のくるぶしの少し上を、メジャーで締めつけずに一周測ります。メジャーがなければ、紙テープを巻いて印を付け、ものさしで長さを測ります。</li>
+        <li><strong>二</strong>着け心地に合わせて、目安の内周を選びます。ぴったりめなら実測＋0.5cm、ゆったりめなら＋1cmが目安です。</li>
+        <li><strong>三</strong>商品ページに記載する内周と照らして選びます。中間のサイズで迷うときは、ゆったりめを選ぶと着け外しがしやすくなります。</li>
+      </ol>
+      <table class="size-table">
+        <caption>手首周りと内周の目安（cm）</caption>
+        <thead><tr><th scope="col">手首周り</th><th scope="col">ぴったりめ</th><th scope="col">ゆったりめ</th></tr></thead>
+        <tbody>
+          <tr><td>14</td><td>14.5</td><td>15</td></tr>
+          <tr><td>15</td><td>15.5</td><td>16</td></tr>
+          <tr><td>16</td><td>16.5</td><td>17</td></tr>
+          <tr><td>17</td><td>17.5</td><td>18</td></tr>
+          <tr><td>18</td><td>18.5</td><td>19</td></tr>
+        </tbody>
+      </table>
+      <p class="note">四神の環は約8mmの珠で仕立てます（内周16cmで、珠は約20粒が目安です）。ブレスレットは、対象条件を明記したうえで無料でサイズ調整します。対象と申込方法は商品ページでご案内します。贈りもので相手のサイズが分からないときも、まずこの表を目安にしてください。</p>
+    </div>
+  </section>
+  <section class="section faq" id="faq" aria-labelledby="faq-title">
+    <div class="wrap narrow">
+      <h2 id="faq-title">よくある質問</h2>
+      <div>
+        <details><summary>サイズはどう選びますか？</summary><p>メジャーで手首の周りを測り、商品ページに記載する内周をご確認ください。無料サイズ調整の対象と申込方法もそちらでご案内します。</p></details>
+        <details><summary>石に処理はされていますか？</summary><p>玄武のブラックアゲートは染色ありです。その他の処理はロットごとに確認し、商品ページに記載します。</p></details>
+        <details><summary>珠の色や模様には個体差がありますか？</summary><p>天然石のため、色、模様、光の映り方は一点ずつ異なります。</p></details>
+        <details><summary>注文してから何日で届きますか？</summary><p>発送の目安は、ご注文前に商品ページでご確認いただけるようご案内します。到着日は配送先や配送状況によって異なります。</p></details>
+        <details><summary>贈りものとして選べますか？</summary><p>商品は和紙で包み、願い札を添えてお届けします。ギフト用の追加包装については商品ページの案内をご確認ください。</p></details>
+        <details><summary>自分の九星がわからないときは？</summary><p><a href="#diagnosis">このページの九星診断</a>で本命星と五行を調べられます。季節や気に入った色からもお選びいただけます。</p></details>
+        <details><summary>石や迎石の儀にはどんな意味がありますか？</summary><p>石の意味は言い伝えに基づきます。迎石の儀は季節に目を向けるひとときとして提案する習わしです。効果を保証するものではありません。</p></details>
+        <details><summary>いつ購入できますか？</summary><p>販売は2027年2月4日20時から、BASEで開始します。価格と発売日時は、1月20日にLINEで先行案内し、1月21日に一般公開します。それまでは、このページと九星診断で、石の紹介をご覧ください。</p></details>
+        <details><summary>返品や交換はできますか？</summary><p>対応の条件は、販売時に商品ページと「特定商取引法に基づく表記」でご案内します。なお、天然石の色・模様・内包物などの個体差は、天然石特有のもので、不良ではありません。</p></details>
+        <div class="material-note" id="materials"><h3>石の素性とお手入れ</h3><p>色や縞、光の映り方は、珠によって異なります。実物写真と素材の詳細は、商品ページでご案内します。</p>      <dl class="specs">
+        <div><dt>珠の大きさ</dt><dd>四神の環は約8mm。</dd></div>
+        <div><dt>石の処理</dt><dd>玄武のブラックアゲートは染色あり。その他の処理はロットごとに確認して記載します。</dd></div>
+        <div><dt>内周と調整</dt><dd>実測した内周、無料サイズ調整の対象と申込方法は商品ページでご案内します。</dd></div>
+        <div><dt>お手入れ</dt><dd>水濡れや強い衝撃を避け、使用後は柔らかい布で拭いてください。</dd></div>
+      </dl></div>
+      </div>
+    </div>
+  </section>
+  <section class="section flow" id="flow" aria-labelledby="flow-title">
+    <div class="wrap narrow">
+      <h2 id="flow-title">石を迎えるまで</h2>
+      <ol class="steps">
+        <li><strong>一</strong>九星診断で、本命星と自分の五行を調べます。</li>
+        <li><strong>二</strong>LINEに登録すると、1月20日の大寒に、価格と発売日時を先にお届けします（一般公開は1月21日）。</li>
+        <li><strong>三</strong>2月4日20時、立春に、BASEで四神の環5本を発売します。</li>
+        <li><strong>四</strong>石が届いたら、迎石の儀と願い札で、迎えるひとときを試してみませんか。</li>
+      </ol>
+    </div>
+  </section>
+  <section class="section final" id="line" aria-labelledby="line-title">
+    <div class="wrap">
+      <svg viewBox="-42 -42 84 84" aria-hidden="true"><g fill="#c9a24d" transform="rotate(-25)"><path d="M 18.6667 -30.7824 A 36 36 0 1 0 18.6667 30.7824 A 31 31 0 1 1 18.6667 -30.7824 Z"/></g></svg>
+      <h2 id="line-title">LINEで先行案内</h2><p>12月22日の冬至から登録受付。<br>1月20日の大寒に、LINEで先行案内をお届けします。</p>
+      <div class="buttons"><a class="button primary" href="#" data-link="line">LINEで先行登録する</a><a class="button" href="#" data-link="instagram">Instagramを見る</a></div>
+      </div>
+  </section>
+  </div>
+</main>
+<div class="sticky-cta"><a class="button" href="#diagnosis">九星診断</a><a class="button primary" href="#" data-link="line" data-fallback="#line">LINEで先行案内</a></div>
+<footer>
+  <div class="wrap">
+    <h2>ご注意</h2><p>五行・九星・四神と石の対応は伝承に基づきます。商品や習わしは、効果を保証するものではありません。</p>
+    <div class="foot"><span>© 玄耀</span><div><a href="#" data-link="tokushoho">特定商取引法に基づく表記</a><a href="#" data-link="privacy">プライバシーポリシー</a></div></div>
+  </div>
+</footer>
+<script>
+document.documentElement.classList.add('js');
+
+document.querySelectorAll('[data-link]').forEach(link => {
+  const url = LINKS[link.dataset.link];
+  link.href = url === '#' ? link.dataset.fallback || '#' : url;
+  if (url === '#' && !link.dataset.fallback) {
+    link.addEventListener('click', event => {
+      event.preventDefault();
+      const message = 'リンクは公開に合わせてご案内します。';
+      let status = link.nextElementSibling;
+      if (!status?.classList.contains('link-note')) {
+        status = document.createElement('small');
+        status.className = 'link-note';
+        status.setAttribute('role', 'status');
+        status.style.display = 'block';
+        link.after(status);
+      }
+      status.textContent = message;
+    });
+  }
+});
+
+// 価格と正確な発売時刻の一般公開は1月21日（日本時間）。
+if (Date.now() >= Date.parse('2027-01-21T00:00:00+09:00')) {
+  document.querySelectorAll('[data-public-price]').forEach(item => { item.hidden = false; });
+}
+
+const header = document.querySelector('header');
+const menu = document.querySelector('.menu');
+const nav = document.querySelector('#site-nav');
+function setMenu(open) {
+  nav.classList.toggle('visible', open);
+  header.classList.toggle('open', open);
+  menu.setAttribute('aria-expanded', open);
+  menu.setAttribute('aria-label', open ? 'メニューを閉じる' : 'メニューを開く');
+}
+menu.addEventListener('click', () => setMenu(menu.getAttribute('aria-expanded') === 'false'));
+nav.addEventListener('click', event => { if (event.target.closest('a')) setMenu(false); });
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
+    setMenu(false);
+    menu.focus();
+  }
+});
+const desktopNav = matchMedia('(min-width: 901px)');
+desktopNav.addEventListener('change', () => setMenu(false));
+function syncHeader() { header.classList.toggle('scrolled', scrollY > 24); }
+addEventListener('scroll', syncHeader, { passive: true });
+syncHeader();
+
+const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+const tablist = document.querySelector('.tabs');
+const tabs = [...tablist.querySelectorAll('button')];
+const panels = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
+const products = [...document.querySelectorAll('.product')];
+
+function selectProduct(index) {
+  tabs.forEach((tab, i) => {
+    tab.setAttribute('aria-selected', i === index);
+    tab.tabIndex = i === index ? 0 : -1;
+    panels[i].hidden = i !== index;
+  });
+}
+tabs.forEach((tab, index) => {
+  tab.addEventListener('click', () => selectProduct(index));
+  tab.addEventListener('keydown', event => {
+    const next = { ArrowRight: (index + 1) % tabs.length, ArrowLeft: (index + tabs.length - 1) % tabs.length, Home: 0, End: tabs.length - 1 }[event.key];
+    if (next === undefined) return;
+    event.preventDefault();
+    selectProduct(next);
+    tabs[next].focus();
+  });
+});
+function syncProductHash() {
+  const index = products.findIndex(product => '#' + product.id === location.hash);
+  if (index >= 0) selectProduct(index);
+}
+selectProduct(0);
+syncProductHash();
+document.querySelector('.plain-tiles').hidden = true;
+tablist.hidden = false;
+addEventListener('hashchange', syncProductHash);
+
+// 詳しい診断ページと同じ、2月4日を境とする簡易計算。
+const stars = [
+  ['一白水星', '水'], ['二黒土星', '土'], ['三碧木星', '木'],
+  ['四緑木星', '木'], ['五黄土星', '土'], ['六白金星', '金'],
+  ['七赤金星', '金'], ['八白土星', '土'], ['九紫火星', '火']
+];
+function calculateStar(year, month, day) {
+  const beforeRisshun = month === 1 || (month === 2 && day < 4);
+  let sum = beforeRisshun ? year - 1 : year;
+  while (sum >= 10) {
+    sum = String(sum).split('').reduce((total, digit) => total + Number(digit), 0);
+  }
+  let number = 11 - sum;
+  if (number >= 10) number -= 9;
+  if (number <= 0) number += 9;
+  return stars[number - 1];
+}
+const elementProducts = {
+  水: [0, '冬の静けさを、深い黒の珠に。'],
+  木: [1, '春の芽吹きを、深い青の珠に。'],
+  火: [2, '夏の陽ざしを、朱い珠に。'],
+  土: [3, '季節の移ろいを、黄金色の珠に。'],
+  金: [4, '秋の澄んだ空気を、乳白の珠に。']
+};
+const form = document.querySelector('#birth-form');
+const birth = document.querySelector('#birth');
+const result = document.querySelector('#result-details');
+const resultLink = document.querySelector('#result-link');
+form.hidden = false;
+birth.addEventListener('input', () => { result.hidden = true; });
+form.addEventListener('submit', event => {
+  event.preventDefault();
+  const [star, element] = calculateStar(...birth.value.split('-').map(Number));
+  const [index, poem] = elementProducts[element];
+  selectProduct(index);
+  document.querySelector('#result-text').textContent = '本命星　' + star + '　／　五行　' + element;
+  document.querySelector('#result-poem').textContent = poem;
+  resultLink.textContent = 'おすすめの環「' + tabs[index].dataset.name + '」を見る';
+  resultLink.href = '#' + products[index].id;
+  result.hidden = false;
+});
+
+if ('IntersectionObserver' in window && !reduced.matches) {
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('reveal');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: .15 });
+  document.querySelectorAll('[data-reveal], .product-copy, .steps li, .timeline li, .section h2').forEach(item => {
+    if (item.getBoundingClientRect().top >= innerHeight) observer.observe(item);
+  });
+}
+
+</script>
+</body>
+</html>
